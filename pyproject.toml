@@ -7,7 +7,7 @@ license = "Apache-2.0"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
-    "pypdfium2>=4.30",
+    "pypdfium2>=5.0",
     "pillow>=10",
 ]
 

@@ -336,7 +336,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "pillow", specifier = ">=10" },
-    { name = "pypdfium2", specifier = ">=4.30" },
+    { name = "pypdfium2", specifier = ">=5.0" },
 ]
 
 [package.metadata.requires-dev]
