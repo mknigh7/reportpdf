@@ -1,0 +1,120 @@
+# Written from rendered pages of pwc-cloud-hopper.pdf; see corpus/expect/README.md.
+
+# Cover title, printed on two lines "Operation / Cloud Hopper".
+[[heading]]
+text = "Operation Cloud Hopper"
+level = 1
+
+# Large red italic section titles under a rule.
+[[heading]]
+text = "Foreword"
+level = 2
+
+[[heading]]
+text = "Executive summary"
+level = 2
+
+[[heading]]
+text = "Motivations behind APT10’s targeting"
+level = 2
+
+[[heading]]
+text = "Shining a light on APT10’s methodology"
+level = 2
+
+[[heading]]
+text = "Appendix A"
+level = 2
+
+# Smaller red italic subsections.
+[[heading]]
+text = "Time-based analysis of APT10’s operations"
+level = 3
+
+[[heading]]
+text = "Initial compromise and lateral movement"
+level = 3
+
+[[heading]]
+text = "Network hopping and exfiltration"
+level = 3
+
+[[heading]]
+text = "Probabilistic language"
+level = 3
+
+# Phrases chosen so the contents page (p2) cannot satisfy them.
+[[order]]
+phrases = ["This report is an initial public release", "Time-based analysis of APT10’s operations", "MSP focused campaign", "Japan focused campaign", "A short history of China-based hacking", "Reconnaissance and targeting", "APT10 malware", "Retooling Efforts", "Since exposure of its operations in 2013", "Collaboration between PwC UK and BAE Systems", "PwC UK reporting", "Third party reports"]
+
+# Page 5: left column, then right column.
+[[order]]
+phrases = ["PwC UK and BAE Systems assess it is highly likely that APT10", "Alongside the research and ongoing tracking of APT10", "As a result of our analysis of APT10’s activities", "Our report will detail the most recent campaigns"]
+
+[[verbatim]]
+text = "staged for exfiltration in multi-part archives, often placed in the Recycle Bin, using either RAR or TAR."
+
+[[verbatim]]
+text = "sometimes named rundll32.exe, to transfer the data directly to the third party system."
+
+# Table cell with a fullwidth low line (U+FF3F).
+[[verbatim]]
+text = "2016県立大学シンポジウムA4＿1025.exe"
+
+[[verbatim]]
+text = "robertorivera@india.com"
+
+[[table]]
+page = 11
+header = ["Japanese Filename", "Translation"]
+
+[[table]]
+page = 12
+header = ["Domain", "Imitating", "Theme", "Description"]
+
+[[table]]
+page = 12
+header = ["Domain", "Registrant email", "Name Server", "Contact Name", "Contact Street"]
+
+[[table]]
+page = 22
+header = ["Qualitative term", "Associated probability range"]
+
+# Vector bubble chart.
+[[figure]]
+page = 6
+box = [40, 303, 292, 463]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 9
+box = [40, 89, 569, 528]
+caption_contains = "Figure 8"
+
+[[figure]]
+page = 11
+box = [239, 588, 568, 734]
+caption_contains = "Figure 10"
+
+[[figure]]
+page = 16
+box = [309, 467, 567, 624]
+caption_contains = "Figure 14"
+
+# Running footers.
+[[absent]]
+text = "Operation Cloud Hopper 19"
+
+[[absent]]
+text = "12 Operation Cloud Hopper"
+
+# Bold italic lead-in of a key-findings group.
+[[not_heading]]
+text = "APT10 has recently unleashed a sustained campaign"
+
+# Red pull-out text opening the Conclusion.
+[[not_heading]]
+text = "APT10 is a constantly evolving, highly"
+
+[[not_heading]]
+text = "Table 2: Domains observed being impersonated by APT10"

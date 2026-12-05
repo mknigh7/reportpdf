@@ -1,0 +1,78 @@
+# Written from rendered pages of badcyber-polish-banks.pdf; see corpus/expect/README.md.
+
+# Title, printed hyphenated across two lines ("informa-" / "tion").
+[[heading]]
+text = "Several Polish banks hacked, informa-tion stolen by unknown attackers"
+level = 1
+
+[[heading]]
+text = "Delivery"
+level = 2
+
+[[heading]]
+text = "Malware"
+level = 2
+
+[[heading]]
+text = "Motivation"
+level = 2
+
+[[heading]]
+text = "Conclusions & IOCs"
+level = 2
+
+[[order]]
+phrases = ["Delivery", "Malware", "Motivation", "Conclusions & IOCs"]
+
+# Code blocks (boxed monospace) on pages 4 to 6.
+[[code]]
+text = "style='left:-2144px;position:absolute;top"
+
+[[code]]
+text = "FC8607C155617E09D540C5030EABAD9A9512F656F16B38682FD50B2007583E9B"
+
+[[code]]
+text = "https://www.eye-watch.in/design/fancybox/Pnf.action"
+
+# Justified body text with "fi"/"ffi" ligatures.
+[[verbatim]]
+text = "Network traffic to exotic locations and encrypted executables nobody recognised on some servers were the first signs of trouble."
+
+[[verbatim]]
+text = "relies on encryption and at the moment of initial analysis was not recognised by available AV solutions."
+
+[[verbatim]]
+text = "Polish banks are frantically scanning their workstations and servers while checking logs"
+
+# Page 1: building photo; page 3: two screenshots.
+[[figure]]
+page = 1
+box = [55, 271, 541, 637]
+
+[[figure]]
+page = 3
+box = [55, 28, 541, 378]
+
+[[figure]]
+page = 3
+box = [55, 483, 541, 696]
+
+# Browser print furniture.
+[[absent]]
+text = "2/28/2017"
+
+[[absent]]
+text = "https://badcyber.com/several-polish-banks-hacked-information-stolen-by-unknown-attackers/"
+
+[[absent]]
+text = "11/12"
+
+# Italic lead-in lines and a caption, not headings.
+[[not_heading]]
+text = "MD5, SHA1, SHA256 hashes of some samples"
+
+[[not_heading]]
+text = "Some C&C IP addresses"
+
+[[not_heading]]
+text = "Current website status is"

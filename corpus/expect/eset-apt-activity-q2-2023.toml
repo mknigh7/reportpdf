@@ -1,0 +1,106 @@
+# Written from rendered pages of eset-apt-activity-q2-2023.pdf; see corpus/expect/README.md.
+#
+# Note: the text pages of this landscape report are laid out in three columns,
+# not two. The column order checks below run down the left, middle, then right
+# column of one page.
+
+[[heading]]
+text = "APT Activity Report"
+level = 1
+
+[[heading]]
+text = "Executive summary"
+
+[[heading]]
+text = "Summary of Iran-aligned APT group activity seen by ESET Research in April 2023 – September 2023"
+
+[[heading]]
+text = "OilRig"
+
+[[heading]]
+text = "Winter Vivern"
+
+[[heading]]
+text = "Other notable APT activities"
+
+[[order]]
+phrases = [
+  "Executive summary",
+  "Targeted countries and verticals",
+  "Summary of China-aligned APT group activity",
+  "Summary of India-aligned APT group activity",
+  "Summary of Iran-aligned APT group activity",
+  "Summary of Middle Eastern APT group activity",
+  "Summary of North Korea-aligned APT group activity",
+  "Summary of Russia-aligned APT group activity",
+  "Other notable APT activities",
+  "About ESET",
+]
+
+# Page 13, three columns: left, then middle, then right.
+[[order]]
+phrases = [
+  "Over the course of Q2 and Q3 2023, ESET researchers continued tracking",
+  "In March 2023, prior to the attack on the Israel Institute of Technology",
+  "deployment of a batch script that downloaded a second payload from the C&C servers.",
+  "In April, we observed OilRig deploying a new toolset to several victims in Israel.",
+  "In early July, we observed a new variant of OilRig’s backdoor, Mango",
+]
+
+# Page 3, three columns: left, then middle, then right.
+[[order]]
+phrases = [
+  "This report summarizes the activities of selected advanced persistent threat (APT) groups",
+  "The prime target of Russia-aligned groups remained Ukraine",
+  "North Korea-aligned groups continued to focus on Japan",
+  "ESET APT Activity Reports contain only a fraction of the cybersecurity intelligence data",
+]
+
+[[verbatim]]
+text = "Notably, Iran-aligned MuddyWater also targeted an unidentified entity in Saudi Arabia, deploying a payload that suggests"
+
+[[verbatim]]
+text = 'deployed in C:\ProgramData\NVIDIA GTX\v10.1, a path that mimics legitimate NVIDIA software.'
+
+[[code]]
+text = "Due to the planned technical work, the"
+
+[[code]]
+text = "javascript\">eval(atob('<base64-encoded"
+
+[[figure]]
+page = 6
+box = [2564, 937, 3690, 1190]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 7
+box = [1054, 636, 2784, 1792]
+caption_contains = "Figure 2"
+
+[[figure]]
+page = 11
+box = [1103, 808, 2723, 1822]
+caption_contains = "Figure 3"
+
+[[figure]]
+page = 18
+box = [1053, 330, 1877, 1336]
+caption_contains = "Figure 4"
+
+[[figure]]
+page = 21
+box = [2564, 632, 3690, 1313]
+caption_contains = "Figure 7"
+
+[[absent]]
+text = "ESET APT ACTIVITY REPORT"
+
+[[absent]]
+text = "APRIL - SEPTEMBER 2023 |"
+
+[[not_heading]]
+text = "Figure 6. Spearphishing email used in Operation RoundPress"
+
+[[not_heading]]
+text = "Dear Colleagues,"

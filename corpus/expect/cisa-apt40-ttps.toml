@@ -1,0 +1,107 @@
+# Written from rendered pages of cisa-apt40-ttps.pdf; see corpus/expect/README.md.
+# No pictures (only the banner seals) and no command/code blocks; the MD5
+# list on pages 7-14 is printed in a monospace font but is an indicator list.
+
+# Page 1: title printed over three lines.
+[[heading]]
+text = "Tactics, Techniques, and Procedures of Indicted APT40 Actors Associated with China’s MSS Hainan State Security Department"
+level = 1
+
+[[heading]]
+text = "SUMMARY"
+level = 2
+
+[[heading]]
+text = "TECHNICAL DETAILS"
+level = 2
+
+[[heading]]
+text = "MITIGATIONS"
+level = 2
+
+[[heading]]
+text = "REFERENCES"
+level = 2
+
+[[heading]]
+text = "APPENDIX: APT40 INDICATORS OF COMPROMISE"
+level = 2
+
+# Grey semibold subsections.
+[[heading]]
+text = "APT40 Indicators of Compromise"
+level = 3
+
+[[heading]]
+text = "Network Defense-in-Depth"
+level = 3
+
+[[heading]]
+text = "MD5 Malware Hashes"
+level = 3
+
+# Bold italic sub-subsections under Network Defense-in-Depth.
+[[heading]]
+text = "Patch and Vulnerability Management"
+level = 4
+
+[[heading]]
+text = "Network Hygiene and Monitoring"
+level = 4
+
+[[order]]
+phrases = ["SUMMARY", "TECHNICAL DETAILS", "APT40 Indicators of Compromise", "MITIGATIONS", "Network Defense-in-Depth", "Patch and Vulnerability Management", "Protect Credentials", "Network Hygiene and Monitoring", "REFERENCES", "APPENDIX: APT40 INDICATORS OF COMPROMISE", "MD5 Malware Hashes"]
+
+# Page 6: three columns of domains, read column by column.
+[[order]]
+phrases = ["airbusocean[.]com", "gttdoskip[.]com", "https://pastebin[.]com/p1mktQpD", "https://pastebin[.]com/vfb5mbbu", "porndec143.chickenkiller[.]com", "santaclarasystem[.]us", "yootypes[.]com"]
+
+# Page 7: two columns of hashes, left column then right.
+[[order]]
+phrases = ["01234c0e41fc23bb5e1946f69e6c6221", "105757d1499f3790e69fb1a41e372fd9", "11166f8319c08c70fc886433a7dac92d", "1ffd883095ff3279b31650ca3a50ad3c"]
+
+[[verbatim]]
+text = "Wu’s CNE activities resulted in the theft of trade secrets, intellectual property, and other high-value information from companies and organizations in the United States and abroad, as well as from multiple foreign governments."
+
+[[verbatim]]
+text = "APT40—aka BRONZE MOHAWK, FEVERDREAM, G0065, Gadolinium, GreenCrash, Hellsing, Kryptonite Panda, Leviathan, MUDCARP, Periscope, Temp.Periscope, and Temp.Jumper—is located in Haikou, Hainan Province"
+
+[[verbatim]]
+text = "Routinely audit configuration and patch management programs to ensure the ability to track and mitigate emerging threats."
+
+# Page 4: net, ipconfig, ping are printed in a monospace font on grey.
+[[verbatim]]
+text = "Log use of system administrator commands such as net, ipconfig, and ping."
+
+[[verbatim]]
+text = "thyssenkrupp-marinesystems[.]org"
+
+[[verbatim]]
+text = "e011784958e7a00ec99b8f2320e92bf4"
+
+[[table]]
+page = 2
+header = ["Tactics", "Activities and Techniques"]
+
+[[absent]]
+text = "FBI | CISA"
+
+[[absent]]
+text = "Page 3 of 14"
+
+[[absent]]
+text = "Product ID: AA20-###A"
+
+[[absent]]
+text = "TLP: WHITE"
+
+# Bold italic grey caption above Table 1.
+[[not_heading]]
+text = "Table 1: APT40 ATT&CK Tactics and Techniques"
+
+# Bold header cell of Table 1 (not "Tactics": the title starts with it).
+[[not_heading]]
+text = "Activities and Techniques"
+
+[[not_heading]]
+text = "This Joint Cybersecurity Advisory uses the MITRE ATT&CK"

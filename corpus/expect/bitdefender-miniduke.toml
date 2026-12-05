@@ -1,0 +1,67 @@
+# Written from rendered pages of bitdefender-miniduke.pdf; see corpus/expect/README.md.
+# (The document is Bitdefender's "A Closer Look at MiniDuke".)
+
+[[heading]]
+text = "A Closer Look at MiniDuke"
+level = 1
+
+[[heading]]
+text = "1. Overview"
+level = 2
+
+[[heading]]
+text = "2. The Infection Vector"
+level = 2
+
+[[heading]]
+text = "6. Command and Control"
+level = 2
+
+[[heading]]
+text = "5.7 Extraction of the secondary Twitter username"
+level = 3
+
+[[heading]]
+text = "5.4.1 Data layout (for samples dated 2011)"
+
+[[heading]]
+text = "Appendix D: E-Mail samples used in attacks"
+
+[[order]]
+phrases = ["1. Overview", "4. Packer Intelligence", "5. Modus Operandi", "6. Command and Control", "7. Malware Versions", "9. Payload: Backdoor", "Appendix A: Process Blacklist", "Appendix G: Samples by Year"]
+
+[[code]]
+text = "Buff[i] = *(DWORD*)interfaces[i].bDescription;"
+
+[[code]]
+text = "N = (*(DWORD*) base64_string % mod_val) + add_val;"
+
+[[code]]
+text = "v = ROL(b, i) length;"
+
+[[verbatim]]
+text = "The switch to mobile.twitter has been done on purpose in order to keep the data traffic to a minimum when a connection with Twitter is made."
+
+[[figure]]
+page = 5
+box = [146, 190, 477, 520]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 9
+box = [175, 99, 448, 333]
+caption_contains = "Figure 2"
+
+[[figure]]
+page = 26
+box = [71, 220, 552, 513]
+caption_contains = "Figure 3"
+
+[[absent]]
+text = "© 2013 Bitdefender"
+
+[[not_heading]]
+text = "Figure 1: Infection mechanism"
+
+[[not_heading]]
+text = "Figure 3: The e-mail bundled with the infected PDF file"

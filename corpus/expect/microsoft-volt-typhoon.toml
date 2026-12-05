@@ -1,0 +1,82 @@
+# Written from rendered pages of microsoft-volt-typhoon.pdf; see corpus/expect/README.md.
+
+# Section headings are all printed at the same size with a rule under them
+# (Initial access, Credential access, Defending against this campaign, ...),
+# so levels are given only for the title.
+[[heading]]
+text = "Volt Typhoon targets US critical infrastructure with living-off-the-land techniques"
+level = 1
+
+[[heading]]
+text = "Post-compromise activity"
+
+[[heading]]
+text = "Credential access"
+
+[[heading]]
+text = "Mitigation and protection guidance"
+
+[[heading]]
+text = "Find commands creating domain controller installation media"
+
+[[heading]]
+text = "Indicators of compromise (IOCs)"
+
+[[order]]
+phrases = ["Initial access", "Post-compromise activity", "Credential access", "Discovery", "Collection", "Command and control", "Mitigation and protection guidance", "Detection details and hunting queries", "Indicators of compromise (IOCs)"]
+
+# KQL hunting queries, pages 7 and 8 (text, not images).
+[[code]]
+text = '| where ProcessCommandLine has_all ("ntdsutil", "create full", "pro")'
+
+[[code]]
+text = "'3e9fc13fab3f8d8120bd01604ee50ff65a40121955a4150a6d2c007d34807642')"
+
+# "hands-" / "on-keyboard" wraps at a hyphen, page 3.
+[[verbatim]]
+text = "they begin conducting hands-on-keyboard activity via the command line."
+
+[[verbatim]]
+text = "Behavior:Win32/WmiSuspProcExec.J!se"
+
+[[verbatim]]
+text = "Mitigating risk from adversaries like Volt Typhoon that rely on valid accounts and living-off-the-land binaries (LOLBins) is particularly challenging."
+
+# Page 1 photo; page 3 attack diagram; command screenshots on pages 4 and 5.
+[[figure]]
+page = 1
+box = [59, 183, 530, 497]
+
+[[figure]]
+page = 3
+box = [59, 56, 536, 237]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 4
+box = [59, 191, 536, 270]
+caption_contains = "Figure 2"
+
+[[figure]]
+page = 5
+box = [59, 272, 536, 403]
+caption_contains = "Figure 6"
+
+# Browser print furniture.
+[[absent]]
+text = "2/2/24, 4:58 PM"
+
+[[absent]]
+text = "techniques | Microsoft Security Blog"
+
+[[absent]]
+text = "https://www.microsoft.com/en-us/security/blog/2023/05/24/"
+
+[[absent]]
+text = "7/10"
+
+[[not_heading]]
+text = "Figure 1. Volt Typhoon attack diagram"
+
+[[not_heading]]
+text = "Volt Typhoon custom FRP executable (SHA-256)"

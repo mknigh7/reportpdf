@@ -1,0 +1,113 @@
+# Written from rendered pages of cisa-mar-taidoor.pdf; see corpus/expect/README.md.
+# Browser print of a web page: no monospace anywhere (the YARA rule, IDA
+# script and Snort rules are printed in the serif body font), so no code checks.
+
+[[heading]]
+text = "MAR-10292089-1.v2 – Chinese Remote Access Trojan: TAIDOOR"
+level = 1
+
+[[heading]]
+text = "Notification"
+level = 2
+
+[[heading]]
+text = "Summary"
+level = 2
+
+[[heading]]
+text = "Findings"
+level = 2
+
+[[heading]]
+text = "Relationship Summary"
+level = 2
+
+[[heading]]
+text = "Mitigation"
+level = 2
+
+[[heading]]
+text = "Recommendations"
+level = 2
+
+[[heading]]
+text = "Document FAQ"
+level = 2
+
+[[order]]
+phrases = ["Notification", "Summary", "Findings", "Relationship Summary", "Mitigation", "Recommendations", "Contact Information", "Document FAQ", "Revisions"]
+
+[[order]]
+phrases = ["Figure 1 - Screenshot of the following strings that are used as imports.", "Figure 2 - Screenshot of the complex stream cipher padding the initial cipher value.", "Figure 3 - Screenshot of the complex steam cipher compressing 2-bytes into 1-byte."]
+
+# Page 1, wraps over two printed lines.
+[[verbatim]]
+text = "Taidoor is installed on a target’s system as a service dynamic link library (DLL) and is comprised of two files."
+
+# Page 4, wraps before the key.
+[[verbatim]]
+text = "The RC4 key used for decryption is, “ar1z7d6556sAyAXtUQc2”."
+
+[[verbatim]]
+text = "The AES key used in hex is, “2B 7E 15 16 28 AE D2 A6 AB F7 15 88 09 CF 4F 3C” IV: “00”."
+
+[[verbatim]]
+text = 'c:\Users\user\Desktop\DllHijackPlushInject\version\Release\MemoryLoad.pdb'
+
+[[verbatim]]
+text = 'C:\Users\user\Desktop\MemLoad(pass symantec)\version\x64\Release\MemoryLoad.pdb'
+
+# Page 2, SHA512 table cell: printed wrapped with a browser-inserted hyphen
+# ("...f98614f94ce-" / "b7b90273..."); the text layer has no hyphen.
+[[verbatim]]
+text = "179e9d9ccbc268cc94a7f6d31f29cf0f7a163db829a4557865f3c1f98614f94ceb7b90273d33eb49ef569cfc9013b76c7de32d7511639a7ab2c352f3137d51b6"
+
+# Page 6, one printed line of the YARA rule.
+[[verbatim]]
+text = "$s6 = { 5A 05 B2 CB E7 45 9D C2 1D 60 F0 4C 04 01 43 85 3B F9 8B 7E }"
+
+# Page 26, one list item that wraps.
+[[verbatim]]
+text = "Disable File and Printer sharing services. If these services are required, use strong passwords or Active Directory authentication."
+
+[[verbatim]]
+text = 'content:"|03|www|06|cnaweb|07|mrslove|03|com|00|"; sid:#########; rev:1;)'
+
+[[table]]
+page = 3
+header = ["MD5", "Name", "Raw Size", "Entropy"]
+
+[[table]]
+page = 21
+header = ["MD5", "Name", "Raw Size", "Entropy"]
+
+[[figure]]
+page = 15
+box = [88, 56, 508, 282]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 15
+box = [88, 320, 508, 622]
+caption_contains = "Figure 2"
+
+[[figure]]
+page = 16
+box = [122, 56, 474, 361]
+caption_contains = "Figure 3"
+
+# Browser print header and footer on every page.
+[[absent]]
+text = "Trojan: TAIDOOR | CISA"
+
+[[absent]]
+text = "9/25/2020"
+
+[[not_heading]]
+text = "What is a MIFR?"
+
+[[not_heading]]
+text = "Can I submit malware to CISA?"
+
+[[not_heading]]
+text = '"Guide to Malware Incident Prevention'

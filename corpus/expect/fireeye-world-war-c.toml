@@ -1,0 +1,107 @@
+# Written from rendered pages of fireeye-world-war-c.pdf; see corpus/expect/README.md.
+
+# Cover title, printed "WORLD WAR C :" (with the space) above the subtitle.
+[[heading]]
+text = "WORLD WAR C :"
+level = 1
+
+# Red section headings.
+[[heading]]
+text = "Executive Summary"
+level = 2
+
+[[heading]]
+text = "A Word of Warning"
+level = 2
+
+[[heading]]
+text = "Asia-Pacific"
+level = 2
+
+[[heading]]
+text = "Russia/Eastern Europe"
+level = 2
+
+[[heading]]
+text = "Middle East"
+level = 2
+
+[[heading]]
+text = "About FireEye"
+level = 2
+
+# Blue subsection headings.
+[[heading]]
+text = "China—the elephant in the room"
+level = 3
+
+[[heading]]
+text = "Russian tactics"
+level = 3
+
+[[heading]]
+text = "Israel: old conflict, new tactics"
+level = 3
+
+[[order]]
+# Starts in body text so the contents page (p2) cannot satisfy it.
+phrases = ["Cyberspace has become a full-blown war zone", "Introduction", "A Word of Warning", "The FireEye Perspective", "Asia-Pacific", "Chinese attacks on the U.S.", "Chinese cyber tactics", "Russia/Eastern Europe", "Russian tactics", "Middle East", "The West", "Conclusion", "About FireEye"]
+
+# Page 3: left column top to bottom, then right column.
+[[order]]
+phrases = ["Cyberspace has become a full-blown war zone", "These covert assaults are largely unseen by the public.", "A cyber attack is best understood not as an end in itself", "Just as each country has a unique political system", "Here is a quick overview:"]
+
+# Page 22: two columns; left column, then right column with "About FireEye".
+[[order]]
+phrases = ["Stronger focus on evasion:", "The analysis and conclusions drawn in this paper are conjectural.", "But Wingfield adds that strategic attribution", "FireEye has invented a purpose-built, virtual machine-based security platform"]
+
+# Page 5: "opera-" / "tions" hyphenated at the line end.
+[[verbatim]]
+text = "intelligence organizations envelop such operations in layers of classification and secrecy."
+
+# Page 3: "know-" / "ledge" hyphenated at the line end.
+[[verbatim]]
+text = "We hope that, armed with this knowledge, security professionals can better identify their attackers and tailor their defenses accordingly."
+
+# Page 21-22 list item 2 runs from the bottom of the left column to the top
+# of the right column, with a Cyrillic phrase.
+[[verbatim]]
+text = "requires the ability to inspect for a prohibited item. President Reagan’s favorite Russian proverb was доверяй, но проверяй, or “trust but verify.”"
+
+[[verbatim]]
+text = "1.35 billion people, or more than four times the population of the United States."
+
+# The tables (Tables 1-4) have row labels only, no header row: no table check.
+
+# Map of China (raster includes white margin; box sits between map and raster).
+[[figure]]
+page = 7
+box = [70, 155, 350, 375]
+
+# Map of Russia.
+[[figure]]
+page = 13
+box = [70, 155, 350, 375]
+
+# Screenshot of the hoax AP tweet.
+[[figure]]
+page = 17
+box = [168, 152, 504, 330]
+
+# Running header on every page; the body only writes "World War C," etc.
+[[absent]]
+text = "World War C: Understanding Nation-State Motives"
+
+[[absent]]
+text = "17 www.fireeye.com"
+
+# Bold lead-ins of bullets and numbered items.
+[[not_heading]]
+text = "Business and Financial Services:"
+
+[[not_heading]]
+text = "Outage of national critical infrastructure:"
+
+# Table caption.
+[[not_heading]]
+text = "Table 1: Characteristics of Chinese cyber attacks"

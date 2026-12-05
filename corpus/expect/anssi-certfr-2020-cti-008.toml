@@ -1,0 +1,160 @@
+# Written from rendered pages of anssi-certfr-2020-cti-008.pdf; see corpus/expect/README.md.
+# Note: some line-end hyphens (e.g. "com-promised" on page 3, "Stea-ler" on page 4)
+# are missing from the text layer; no check spans them.
+
+# Cover title (page 1), printed in capitals over two lines.
+[[heading]]
+text = "THE MALWARE DRIDEX: ORIGINS AND USES"
+level = 1
+
+[[heading]]
+text = "1 The malware Dridex"
+level = 2
+
+[[heading]]
+text = "1.1 Changes in functionality since 2014"
+level = 3
+
+[[heading]]
+text = "1.1.1 Functionality"
+level = 4
+
+# Page 7: the text layer has an ASCII apostrophe here (the table of contents has a curly one).
+[[heading]]
+text = "2 Dridex' developers: Evil Corp"
+level = 2
+
+[[heading]]
+text = "2.1 The group’s origins: ZeuS, JabberZeuS and GameOverZeuS"
+level = 3
+
+# Page 9: ASCII apostrophe in the text layer.
+[[heading]]
+text = "2.2.2 Evil Corp's development since 2017"
+level = 4
+
+# Page 9: unnumbered bold run-in heading below 2.2.2.
+[[heading]]
+text = "The ransomware BitPaymer"
+
+[[heading]]
+text = "3.1.1 The botnet CraP2P (alias Necurs)"
+level = 4
+
+[[heading]]
+text = "3.4 Exploit kits"
+level = 3
+
+[[heading]]
+text = "5 Methods of detection"
+level = 2
+
+[[heading]]
+text = "6.4 Appendix 4: On the links between Dridex and Cridex"
+level = 3
+
+[[order]]
+phrases = ["Surfacing in June 2014, Dridex is the fifth variant", "Dridex is constantly being upgraded.", "While some banking trojans are sold alone and deployed by the customer", "In 2005-2006 or thereabouts, M. Bogachev", "Discovered in July 2017 [28], the ransomware Bitpaymer", "Active from 2012 to 2020, CraP2P is a botnet", "Since 2019, Dridex v4 botnets, ID 199 and 501", "The malware Dridex illustrates just how complicated", "The compromise indicators indicated below may be blocked", "ZeuS serves two key purposes:", "The similarity in names and behaviour between the malware families Dridex and Cridex"]
+
+# Page 3, wraps over two printed lines.
+[[verbatim]]
+text = "Surfacing in June 2014, Dridex is the fifth variant of the banking trojan Bugat, active between 2010 and 2013 [1], enhanced with features specific to GameOverZeuS (GoZ) [2], which was active until 2014."
+
+# Page 7, wraps.
+[[verbatim]]
+text = "In May 2014, the FBI-led Operation Tovar, supported by the Russian police [20], took down the infrastructure of GoZ and Cryptolocker, as well as the P2P network of the GoZ botnet."
+
+# Page 11, wraps.
+[[verbatim]]
+text = "Active from 2012 to 2020, CraP2P is a botnet specialising in the distribution of phishing campaigns and malware, on behalf of various threat actor groups."
+
+# Page 15, wraps.
+[[verbatim]]
+text = "However, the string of indictments that have built up over the past decade against members of Evil Corp has helped to better pinpoint the group’s activities, connecting individuals to cyberattacks and malware."
+
+# Page 10, defanged domain.
+[[verbatim]]
+text = "www.doppleshare[.]top/"
+
+# Page 19, defanged address, wraps.
+[[verbatim]]
+text = "most likely registered using the email address dridex[@]mail.ru created specifically for the occasion."
+
+# Page 16 table cell.
+[[verbatim]]
+text = "https://masteronare.com/function.php?3b3988df-c05b-4fca-93cc-8f82af0e3d2b"
+
+# Page 17 table cell (table continued from page 16, no header row repeated).
+[[verbatim]]
+text = "1d778359ab155cb190b9f2a7086c3bcb4082aa195ff8f754dae2d665fd20aa05"
+
+[[table]]
+page = 16
+header = ["IOC", "Type", "Comment"]
+
+[[figure]]
+page = 4
+box = [128, 160, 468, 335]
+caption_contains = "General composition"
+
+[[figure]]
+page = 5
+box = [128, 78, 468, 378]
+caption_contains = "How the botnet Dridex works"
+
+[[figure]]
+page = 6
+box = [71, 173, 524, 318]
+
+[[figure]]
+page = 8
+box = [71, 161, 524, 616]
+
+[[figure]]
+page = 9
+box = [156, 398, 439, 650]
+
+[[figure]]
+page = 12
+box = [128, 78, 468, 308]
+
+[[figure]]
+page = 13
+box = [156, 78, 439, 347]
+
+[[figure]]
+page = 13
+box = [71, 540, 524, 685]
+caption_contains = "Dridex infection chain via FakeUpdates"
+
+[[figure]]
+page = 19
+box = [71, 490, 524, 600]
+caption_contains = "Tweets by DridexBOT"
+
+[[figure]]
+page = 20
+box = [156, 78, 439, 218]
+
+# Running TLP marking, top and bottom of every page; not in body text.
+[[absent]]
+text = "TLP:WHITE"
+
+[[absent]]
+text = "Page 3 sur 24"
+
+[[absent]]
+text = "Page 16 sur 24"
+
+# Running header (the cover title is printed in capitals, so this case does not recur).
+[[absent]]
+text = "The malware Dridex: origins and uses"
+
+[[not_heading]]
+text = "Comment: Because TA505 used one of the three most active botnet IDs"
+
+[[not_heading]]
+text = "Fig. 2.1 : Mapping of links between Russian-speaking cybercriminal groups"
+
+[[not_heading]]
+text = "The affiliates are distinguished by:"

@@ -1,0 +1,491 @@
+# Written from rendered pages of gh2.pdf; see corpus/expect/README.md.
+#
+# Notes: page numbers exist only as invisible text (not rendered), and the
+# only visible furniture is the Dr.Web logo header and a green footer rule
+# (both images), so there are no [[absent]] checks. Code blocks are the
+# grey-boxed Courier New listings; IDA screenshots of code are raster figures.
+
+# ---------------------------------------------------------------- headings
+
+[[heading]]
+text = "Study of an APT attack on a telecommunications company in Kazakhstan"
+level = 1
+
+[[heading]]
+text = "Introduction"
+level = 2
+
+[[heading]]
+text = "Remote Rover"
+level = 2
+
+[[heading]]
+text = "Conclusion"
+level = 2
+
+[[heading]]
+text = "Operating Routine of Discovered Malware Samples"
+level = 2
+
+[[heading]]
+text = "BackDoor.PlugX.93"
+level = 3
+
+[[heading]]
+text = "BackDoor.Siggen2.3622"
+level = 3
+
+[[heading]]
+text = "BackDoor.Whitebird.30"
+level = 3
+
+[[heading]]
+text = "Trojan.DownLoader43.44599"
+level = 3
+
+[[heading]]
+text = "Trojan.Loader.891"
+level = 3
+
+[[heading]]
+text = "Trojan.Loader.896"
+level = 3
+
+[[heading]]
+text = "Trojan.Uacbypass.21"
+level = 3
+
+[[heading]]
+text = "Appendix. Indicators of Compromise"
+level = 2
+
+[[heading]]
+text = "Preparing procedures"
+
+[[heading]]
+text = "Control server protocol"
+
+[[heading]]
+text = "Shellcode"
+
+[[heading]]
+text = "Network indicators"
+
+[[heading]]
+text = "SHA1 hashes"
+
+# ---------------------------------------------------------------- code blocks
+
+[[code]]   # p5, Remote Rover config (first line has Chinese path)
+text = "OneClock.exe"
+
+[[code]]   # p5, translated path
+text = 'remote\2021\RR\Configuration backup\telecom.cfg'
+
+[[code]]   # p9-10, PlugX hash script
+text = "name_dll = library[len(library) - 1].upper() + b'\\x00'"
+
+[[code]]   # p12, IDAPython xor_dec
+text = "idaapi.patch_dword(address, idaapi.get_dword(address) ^ key)"
+
+[[code]]   # p16, registry values for the MD5 key
+text = 'HKLM\System\ControlSet001\Control\ComputerName\ComputerName'
+
+[[code]]   # p16, shellcode registry keys
+text = 'HKCU\Software\BINARY'
+
+[[code]]   # p18, Siggen2 decrypt script
+text = "s[i] = (((s[i + 1] * s[i + 1]) ^ s[i]) & 0xff)"
+
+[[code]]   # p19, heartbeat URL
+text = "https://blog.globnewsline.com:443/db/db.asp?m=w&n=~A<macaddr>.t"
+
+[[code]]   # p19 and p20 (two identical one-line blocks)
+text = "https://blog.globnewsline.com:443/db/A<macaddr>.c"
+
+[[code]]   # p21 and p42 (two identical blocks)
+text = "k = (k + c) & 0xff"
+
+[[code]]   # p21, struct st_proxy
+text = "char proxy_password[64];"
+
+[[code]]   # p22, struct st_config (continuation of the p21 block)
+text = "char inject_target_usr[260];"
+
+[[code]]   # p23, enum em_flags
+text = "INSTALL_AS_MSTASK = 0x8,"
+
+[[code]]   # p24, ini example
+text = "[AntiVir]"
+
+[[code]]   # p27, IDAPython C&C decrypt
+text = "address = 0x416200"
+
+[[code]]   # p34, struct computer_info
+text = "uint32_t oem_code_page_id;"
+
+[[code]]   # p35, AES decryption
+text = "decipher = AES.new(key, AES.MODE_CBC, iv)"
+
+[[code]]   # p38
+text = "def hash_lib_whitebird(name: bytes) -> int:"
+
+[[code]]   # p39 (continuation of the p38 block)
+text = "def hash_func_whitebird(name: bytes) -> int:"
+
+[[code]]   # p47, patch fragment
+text = "push 0x100010B0 ; func_addr"
+
+[[code]]   # p48, Loader.896 hash script
+text = "hash_name_func = ord(j) + ror(hash_name_func, 0x07,"
+
+[[code]]   # p49, struct api_addr
+text = "LPSTR (__stdcall *lstrcat)(LPSTR, LPCSTR);"
+
+[[code]]   # p50, shellcode decrypt
+text = "dec.append(((enc[i] ^ 0xbb) - 1) & 0xff)"
+
+[[code]]   # p50, struct st_mw
+text = "DWORD *payload_entry;"
+
+[[code]]   # p51, config decrypt
+text = "key1 = (key1 + (key1 >> 5) - 0x22222222) & 0xFFFFFFFF"
+
+[[code]]   # p52-53, payload decrypt
+text = "enc = open('enc_payload', 'rb').read()"
+
+[[code]]   # p53 (continuation of the p52 block)
+text = "key2 = (key2 + 0xCCCCCCCC - (key2 << 7)) & 0xFFFFFFFF"
+
+# ---------------------------------------------------------------- verbatim
+
+[[verbatim]]   # PlugX SHA1
+text = "a8bff99e1ea76d3de660ffdbd78ad04f81a8c659"
+
+[[verbatim]]   # Siggen2 SHA1
+text = "be4d8344669f73e9620b9060fd87bc519a05617a"
+
+[[verbatim]]   # spans a printed line break (p7)
+text = "the attackers managed to remain undetected for as long as other targeted attack incidents"
+
+[[verbatim]]   # spans a printed line break (p19)
+text = 'using User-Agent "Mozilla/5.0 (X11; Windows x86_64; rv:70.0) Gecko/20100101 Firefox/70.0"'
+
+[[verbatim]]   # path printed without the backslash after C: (p23)
+text = 'C:Users\Public\Downloads\clockinstall.tmp'
+
+[[verbatim]]   # registry key in a list item (p24)
+text = 'HKCU\Software\Microsoft\Windows\CurrentVersion\Internet Settings'
+
+[[verbatim]]   # certificate thumbprint in a list item (p37)
+text = "4F638B91E12390598F037E533C0AEA529AD1A371"
+
+[[verbatim]]   # URL broken across two printed lines with no space (p56)
+text = "https://github.com/cnsimo/BypassUAC/blob/master/BypassUAC_Dll/dllmain"  # wraps before .cpp
+
+[[verbatim]]   # p28
+text = "C&C server—159.65.157.100:443"
+
+[[verbatim]]   # p45
+text = 'It checks if the name contains the substring "ers." (msrers.exe)'
+
+[[verbatim]]   # IOC appendix (p59)
+text = "f783fc5d3fc3f923c2b99ef3a15a38a015e2735a: McUiCfg.dll"
+
+[[verbatim]]   # IOC appendix (p61)
+text = "23873bf2670cf64c2440058130548d4e4da412dd: AkavMiqo.exe"
+
+# ---------------------------------------------------------------- order
+
+[[order]]
+phrases = [
+  "In October 2021, one of Kazakhstan",
+  "Command and control server for BackDoor.Whitebird.30 calls Remote Rover",
+  "During the investigation of the targeted attack",
+  "The PlugX backdoor module is written in C.",
+  "A backdoor written in Go.",
+  "A multi-functional backdoor trojan",
+  "The trojan is written in C++.",
+  "The trojan folder contains the following files:",
+  "The backdoors downloader, PlugX, is written in C.",
+  "It elevates backdoor privileges.",
+  "f783fc5d3fc3f923c2b99ef3a15a38a015e2735a",
+  "209.250.241.35",
+]
+
+[[order]]
+phrases = [
+  "a8bff99e1ea76d3de660ffdbd78ad04f81a8c659",
+  "be4d8344669f73e9620b9060fd87bc519a05617a",
+  "abfd737b14413a7c6a21c8757aeb6e151701626a",
+  "1a4b8232237651881750911853cf22d570eada9e",
+  "595b5a7f25834df7a4af757a6f1c2838eea09f7b",
+  "ff82dcadb969307f93d73bbed1b1f46233da762f",
+  "7412b13e27433db64b610f40232eb4f0bf2c8487",
+]
+
+# ---------------------------------------------------------------- tables
+
+[[table]]
+page = 13
+header = ["Function name", "Hash"]
+
+[[table]]
+page = 25
+header = ["opcode", "Command"]
+
+[[table]]
+page = 36
+header = ["Command ID", "Command"]
+
+[[table]]
+page = 48
+header = ["Function name", "Hash"]
+
+# ---------------------------------------------------------------- not_heading
+
+[[not_heading]]   # bold lead-in label of the sample metadata
+text = "Added to the Dr.Web virus database:"
+
+[[not_heading]]
+text = "SHA1 hash:"
+
+[[not_heading]]   # plain body-font line that reads like a heading (p19)
+text = "Communication with the command and control server"
+
+[[not_heading]]   # short label line before a figure (p18)
+text = "Encrypted file’s length"
+
+[[not_heading]]   # label before a figure (p39)
+text = "Main function:"
+
+[[not_heading]]   # label before a table (p13)
+text = "Received features:"
+
+# ---------------------------------------------------------------- figures
+# Every body raster image is a screenshot (IDA listings, hex dumps, the Remote
+# Rover UI on p5). None has a caption.
+
+[[figure]]
+page = 5
+box = [89, 197, 548, 473]
+
+[[figure]]
+page = 8
+box = [89, 439, 479, 529]
+
+[[figure]]
+page = 9
+box = [89, 83, 479, 403]
+
+[[figure]]
+page = 9
+box = [89, 415, 479, 656]
+
+[[figure]]
+page = 11
+box = [89, 83, 458, 278]
+
+[[figure]]
+page = 11
+box = [89, 332, 430, 425]
+
+[[figure]]
+page = 11
+box = [89, 425, 400, 553]
+
+[[figure]]
+page = 12
+box = [89, 83, 479, 181]
+
+[[figure]]
+page = 12
+box = [89, 181, 382, 329]
+
+[[figure]]
+page = 13
+box = [89, 83, 479, 367]
+
+[[figure]]
+page = 15
+box = [89, 83, 404, 415]
+
+[[figure]]
+page = 15
+box = [89, 469, 407, 728]
+
+[[figure]]
+page = 16
+box = [89, 146, 479, 559]
+
+[[figure]]
+page = 17
+box = [89, 83, 479, 244]
+
+[[figure]]
+page = 17
+box = [89, 283, 394, 327]
+
+[[figure]]
+page = 17
+box = [89, 366, 403, 463]
+
+[[figure]]
+page = 18
+box = [89, 674, 479, 725]
+
+[[figure]]
+page = 23
+box = [89, 353, 479, 438]
+
+[[figure]]
+page = 24
+box = [89, 125, 479, 170]
+
+[[figure]]
+page = 24
+box = [89, 611, 479, 669]
+
+[[figure]]
+page = 25
+box = [89, 83, 479, 308]
+
+[[figure]]
+page = 28
+box = [89, 83, 479, 349]
+
+[[figure]]
+page = 29
+box = [89, 83, 479, 437]
+
+[[figure]]
+page = 29
+box = [89, 437, 368, 643]
+
+[[figure]]
+page = 30
+box = [89, 83, 457, 560]
+
+[[figure]]
+page = 31
+box = [89, 83, 436, 346]
+
+[[figure]]
+page = 32
+box = [89, 83, 479, 524]
+
+[[figure]]
+page = 33
+box = [89, 83, 461, 556]
+
+[[figure]]
+page = 34
+box = [89, 83, 452, 410]
+
+[[figure]]
+page = 35
+box = [89, 83, 479, 259]
+
+[[figure]]
+page = 35
+box = [89, 485, 479, 752]
+
+[[figure]]
+page = 37
+box = [89, 554, 479, 719]
+
+[[figure]]
+page = 38
+box = [89, 83, 479, 133]
+
+[[figure]]
+page = 38
+box = [89, 187, 448, 376]
+
+[[figure]]
+page = 39
+box = [89, 284, 479, 365]
+
+[[figure]]
+page = 39
+box = [89, 404, 479, 698]
+
+[[figure]]
+page = 40
+box = [89, 293, 548, 531]
+
+[[figure]]
+page = 40
+box = [89, 543, 479, 623]
+
+[[figure]]
+page = 41
+box = [89, 83, 548, 833]
+
+[[figure]]
+page = 43
+box = [89, 83, 548, 634]
+
+[[figure]]
+page = 44
+box = [89, 83, 548, 347]
+
+[[figure]]
+page = 45
+box = [89, 382, 433, 641]
+
+[[figure]]
+page = 46
+box = [89, 83, 479, 361]
+
+[[figure]]
+page = 46
+box = [89, 415, 479, 726]
+
+[[figure]]
+page = 47
+box = [89, 179, 479, 263]
+
+[[figure]]
+page = 47
+box = [89, 317, 418, 703]
+
+[[figure]]
+page = 50
+box = [89, 83, 479, 322]
+
+[[figure]]
+page = 51
+box = [89, 83, 479, 386]
+
+[[figure]]
+page = 52
+box = [89, 83, 479, 169]
+
+[[figure]]
+page = 52
+box = [89, 208, 479, 556]
+
+[[figure]]
+page = 53
+box = [89, 524, 328, 551]
+
+[[figure]]
+page = 55
+box = [89, 83, 413, 473]
+
+[[figure]]
+page = 55
+box = [89, 485, 548, 724]
+
+[[figure]]
+page = 56
+box = [89, 140, 479, 217]
+
+[[figure]]
+page = 57
+box = [89, 83, 367, 656]
+
+[[figure]]
+page = 58
+box = [89, 83, 434, 440]

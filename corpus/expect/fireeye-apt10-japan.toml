@@ -1,0 +1,85 @@
+# Written from rendered pages of fireeye-apt10-japan.pdf; see corpus/expect/README.md.
+
+[[heading]]
+text = "APT10 Targeting Japanese Corporations Using Updated TTPs"
+level = 1
+
+[[heading]]
+text = "Introduction"
+level = 2
+
+[[heading]]
+text = "Attack Overview"
+level = 2
+
+[[heading]]
+text = "Evolution of UPPERCUT"
+level = 2
+
+[[heading]]
+text = "Conclusion"
+level = 2
+
+[[order]]
+phrases = ["Introduction", "Attack Overview", "Evolution of UPPERCUT", "Conclusion"]
+
+[[verbatim]]
+text = 'C:\Windows\System32\cmd.exe" /c certutil -decode C:\ProgramData\padre1.txt C:\ProgramData\\GUP.txt'
+
+[[verbatim]]
+text = 'C:\Windows\System32\esentutl.exe" /y C:\ProgramData\\libcurl.txt /d C:\ProgramData\libcurl.dll /o'
+
+[[verbatim]]
+text = "This backdoor is well-known in the security community as ANEL, and it used to come in beta or RC (release candidate) until recently."
+
+[[verbatim]]
+text = "then the default key f12df6984bb65d18e2561bd017df29ee1cf946efa5e510802005aeee9035dd53 will be used."
+
+[[table]]
+page = 1
+header = ["File Name", "MD5", "Size", "C2"]
+
+[[table]]
+page = 7
+header = ["C2", "MD5", "Blowfish Key"]
+
+[[table]]
+page = 8
+header = ["Commands", "Description"]
+
+[[figure]]
+page = 2
+box = [57, 28, 537, 505]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 3
+box = [55, 416, 540, 629]
+caption_contains = "Figure 3"
+
+[[figure]]
+page = 5
+box = [126, 28, 468, 355]
+caption_contains = "Figure 5"
+
+[[figure]]
+page = 6
+box = [55, 28, 540, 302]
+caption_contains = "Figure 7"
+
+[[figure]]
+page = 6
+box = [55, 452, 540, 675]
+caption_contains = "Figure 8"
+
+[[absent]]
+text = "4/9"
+
+[[absent]]
+text = "8/9"
+
+[[not_heading]]
+text = "Figure 7: Attack overview"
+
+[[not_heading]]
+text = "Table 5: Supported commands"

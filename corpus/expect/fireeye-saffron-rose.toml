@@ -1,0 +1,108 @@
+# Written from rendered pages of fireeye-saffron-rose.pdf; see corpus/expect/README.md.
+
+# Page 1 cover: the title is printed on two lines ("OPERATION" / "SAFFRON ROSE")
+# above "2013".
+[[heading]]
+text = "OPERATION SAFFRON ROSE"
+level = 1
+
+[[heading]]
+text = "Background"
+level = 2
+
+[[heading]]
+text = "Attack Vectors"
+level = 2
+
+[[heading]]
+text = "Spear phishing"
+level = 3
+
+[[heading]]
+text = "The “Stealer” Malware"
+level = 2
+
+# Page 7: printed on two lines under the red section heading.
+[[heading]]
+text = "Host-based Indicators and Malware Functionality"
+level = 3
+
+[[heading]]
+text = "Process Debug (PDB) Strings"
+level = 3
+
+[[heading]]
+text = "Command-and-Control Infrastructure"
+level = 2
+
+[[heading]]
+text = "Victimology"
+level = 2
+
+# Section order, using body phrases (the headings also occur in the page 2
+# contents list).
+[[order]]
+phrases = ["The transition from patriotic hacking to cyber", "We have observed the Ajax Security Team use a variety of vectors", "malware family that they identify simply as ‘Stealer’.", "we recovered two different tools", "The CnC infrastructure consists of distinct", "information on 77 victims", "formed by personas named", "The increased politicization of the Ajax Security"]
+
+# Page 3: left column, then right column (the large pull quote above both is
+# left out).
+[[order]]
+phrases = ["Ajax Security Team, a hacking group believed to be operating from Iran", "web site defacement operations.", "anti-censorship technologies that bypass Iran’s Internet filtering system.", "The transition from patriotic hacking to cyber espionage is not an uncommon phenomenon.", "made the transition to cyber espionage by founding a “hacker-for-hire” group"]
+
+[[verbatim]]
+text = "It utilizes the passphrase ‘HavijeBaba’ and a salt of ‘salam!*%#’ as an input to PBKDF2"
+
+[[verbatim]]
+text = "6dc7cc33a3cdcfee6c4edb6c085b869d was bundled with an installer for Ultrasurf Proxy software."
+
+[[verbatim]]
+text = 'f:\Projects\C#\Stealer\source\Stealer\'
+
+[[verbatim]]
+text = "1d4d9f6e6fa1a07cb0a66a9ee06d624a"
+
+[[verbatim]]
+text = "The domain intel-update[.]com resolved to the IP address 88.150.227.197, which also hosted"
+
+[[verbatim]]
+text = 'Data\IntelRapidStart\AppTransferWiz.dll”,#110'
+
+# Page 11: monospace box listing the VS_VERSION_INFO resource.
+[[code]]
+text = "Assembly Version"
+
+[[table]]
+page = 7
+header = ["File", "Functionality"]
+
+[[table]]
+page = 16
+header = ["Domain", "IP", "First Seen", "Last Seen"]
+
+[[figure]]
+page = 5
+box = [158, 412, 540, 558]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 14
+box = [104, 325, 551, 505]
+caption_contains = "Figure 11"
+
+[[figure]]
+page = 15
+box = [99, 508, 543, 680]
+
+[[figure]]
+page = 12
+box = [261, 342, 400, 455]
+
+[[absent]]
+text = "Fireeye: Operation Saffron Rose 2013"
+
+# Page 3: large-type pull quote above the columns.
+[[not_heading]]
+text = "We believe we’re seeing an evolution"
+
+[[not_heading]]
+text = "Figure 3: StartBypass"

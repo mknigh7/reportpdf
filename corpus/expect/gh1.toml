@@ -1,0 +1,159 @@
+# Written from rendered pages of gh1.pdf; see corpus/expect/README.md.
+
+# --- headings ---
+[[heading]]
+text = "RomCom Threat Actor Abuses KeePass and SolarWinds to Target Ukraine and Potentially the United Kingdom"
+level = 1
+
+[[heading]]
+text = "Summary"
+level = 2
+
+[[heading]]
+text = "Attack Vector"
+level = 2
+
+[[heading]]
+text = "RomCom Weaponization"
+level = 2
+
+[[heading]]
+text = "RomCom SolarWinds Network Performance Monitor Campaign"
+
+[[heading]]
+text = "KeePass RomCom Campaign"
+
+[[heading]]
+text = "Conclusions"
+level = 2
+
+[[heading]]
+text = "RomCom RAT Indicators of Compromise (IoCs)"
+level = 2
+
+[[heading]]
+text = "About The BlackBerry Research & Intelligence Team"
+
+# --- figures ---
+# Page 1 hero illustration (rat on red background) under the title.
+[[figure]]
+page = 1
+box = [55, 156, 540, 449]
+
+[[figure]]
+page = 2
+box = [55, 311, 540, 530]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 2
+box = [55, 595, 540, 770]
+caption_contains = "Figure 2"
+
+[[figure]]
+page = 3
+box = [55, 317, 540, 700]
+caption_contains = "Figure 3"
+
+[[figure]]
+page = 5
+box = [55, 56, 540, 258]
+caption_contains = "Figure 4"
+
+[[figure]]
+page = 5
+box = [55, 311, 540, 537]
+caption_contains = "Figure 5"
+
+[[figure]]
+page = 6
+box = [55, 56, 540, 245]
+caption_contains = "Figure 6"
+
+# Figure 7's caption is printed at the top of page 7, after a page break.
+[[figure]]
+page = 6
+box = [55, 483, 540, 769]
+
+[[figure]]
+page = 7
+box = [55, 98, 540, 433]
+caption_contains = "Figure 8"
+
+# --- verbatim ---
+[[verbatim]]
+text = "we believe some English-speaking countries are being targeted as well"
+
+[[verbatim]]
+text = "real SolarWinds sales personnel might contact the victim"
+
+[[verbatim]]
+text = 'c:\users\123\source\repos\ins_asi\win32\release\instlib.pdb'
+
+[[verbatim]]
+text = 'C:\Users\user\AppData\Local\Temp\winver.dll'
+
+[[verbatim]]
+text = 'C:\Users\123\source\repos\ins_asi\Win32\Release\setup.pdb'
+
+[[verbatim]]
+text = 'href="privacy/uk_term.html"'
+
+[[verbatim]]
+text = "246DFE16A9248D7FB90993F6F28B0EBE87964FFD2DCDB13105096CDE025CA614"
+
+[[verbatim]]
+text = "Tue Aug 02 16:20:43 2022"
+
+[[verbatim]]
+text = "combinedresidency[.]org"
+
+[[verbatim]]
+text = "5f187393acdeb67e76126353c74b6080d3e6ccf28ae580658c670d8b6e4aacc1"
+
+[[verbatim]]
+text = "Issuer: C=GB, ST=Greater London, L=Harmondsworth, O=British Government, OU=dgtlocean.com"
+
+[[verbatim]]
+text = "Figure 3 – Extracted contents of \"SolarWinds-Orion-NPM-Eval.zip\""
+
+# --- order ---
+[[order]]
+phrases = ["Summary", "Attack Vector", "RomCom Weaponization", "KeePass RomCom Campaign", "Conclusions", "RomCom RAT Indicators of Compromise"]
+
+[[order]]
+phrases = ["Figure 2 – Fake SolarWinds website", "Figure 4 – Legitimate KeePass website", "Figure 6 – Contents of the malicious archive", "Figure 8 – PDF Reader Pro spoofed website"]
+
+# --- tables ---
+[[table]]
+page = 8
+header = ["Filename", "Solarwinds-Orion-NPM-Eval.zip"]
+
+# --- furniture ---
+[[absent]]
+text = "12/7/22, 9:31 AM"
+
+[[absent]]
+text = "1/9"
+
+[[absent]]
+text = "5/9"
+
+[[absent]]
+text = "9/9"
+
+# --- traps ---
+[[not_heading]]
+text = "Update 12.01.22"
+
+[[not_heading]]
+text = "Hashes (md5"
+
+[[not_heading]]
+text = "Issuer: C=GB"
+
+[[not_heading]]
+text = "Setup.exe – The file"
+
+[[not_heading]]
+text = "Figure 6"

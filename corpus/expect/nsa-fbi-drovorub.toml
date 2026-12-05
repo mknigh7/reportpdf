@@ -1,0 +1,155 @@
+# Written from rendered pages of nsa-fbi-drovorub.pdf; see corpus/expect/README.md.
+
+# Page 1 cover title, printed on three lines. The same string is also the
+# running header of every later page.
+[[heading]]
+text = "Russian GRU 85th GTsSS Deploys Previously Undisclosed Drovorub Malware"
+level = 1
+
+# Levels follow the printed styles, which agree with the page 4 contents:
+# large bold = 2, bold italic = 3, small bold = 4.
+[[heading]]
+text = "Executive Summary"
+level = 2
+
+[[heading]]
+text = "Introduction"
+level = 2
+
+[[heading]]
+text = "What is Drovorub?"
+level = 3
+
+[[heading]]
+text = "Drovorub Technical Details"
+level = 2
+
+[[heading]]
+text = "Drovorub Components Configuration"
+level = 3
+
+[[heading]]
+text = "Drovorub-server Configuration"
+level = 4
+
+[[heading]]
+text = "Why is the malware called “Drovorub”, and what does it mean?"
+level = 3
+
+[[heading]]
+text = "Detection"
+level = 3
+
+[[heading]]
+text = "Drovorub-kernel Module Detection Method"
+level = 4
+
+[[heading]]
+text = "Prevent Untrusted Kernel Modules"
+level = 4
+
+[[heading]]
+text = "Works Cited"
+level = 2
+
+# Section order, using body phrases (the headings also occur in the page 4
+# contents list).
+[[order]]
+phrases = ["The Russian General Staff Main Intelligence Directorate (GRU) 85th Main Special Service Center", "The kernel module rootkit uses a variety of means to hide itself", "Drovorub is proprietary malware developed for use by the Russian General Staff", "The following sections contain technical details of Drovorub", "Below is a discussion of the advantages and disadvantages", "The mitigations are designed to prevent Drovorub’s persistence", "Configuring the System > Priming the kernel."]
+
+[[verbatim]]
+text = "is deploying previously undisclosed malware for Linux® systems, called Drovorub, as part of its cyber espionage operations."
+
+[[verbatim]]
+text = "published information linking IP address 82.118.242.171 to Strontium infrastructure"
+
+[[verbatim]]
+text = "185.86.149.125 in April 2019."
+
+# Page 8: the text layer has a straight opening quote before "to fell”.
+[[verbatim]]
+text = 'Rub [руб] translates to "to fell”, or “to chop.”'
+
+[[verbatim]]
+text = "f_path.dentry->d_inode->i_op->lookup"
+
+[[verbatim]]
+text = "e8424a4de6c57f238305c06a33e241542c099283"
+
+[[code]]
+text = '"priv_key_file" : "<PRIVATE_KEY_FILE>",'
+
+[[code]]
+text = "Sec-WebSocket-Key: Ui/SCrtEKS/BaslV9vSMUw=="
+
+[[code]]
+text = '{"name":"mode","value":"c2lnbmlu"},'
+
+[[code]]
+text = "-rw-r-----. 1 root root 68952 dr_mod.0xffffffffa0008060.lkm"
+
+[[code]]
+text = "25201760:<6>kgdbts:RUN do_fork for %i breakpoints"
+
+# Page 41: the text layer has curly quotes here.
+[[code]]
+text = "echo “ASDFZXCV:hf:testfile” > /dev/zero"
+
+[[code]]
+text = 'alert tcp any any -> any any (msg:"Drovorub WebSocket Ping";'
+
+[[code]]
+text = '$s_18 = "sc!^2a" wide ascii'
+
+[[table]]
+page = 7
+header = ["Drovorub Component", "Function"]
+
+[[table]]
+page = 20
+header = ["Module", "Module (Base64)", "Description"]
+
+[[table]]
+page = 20
+header = ["Action", "Action (Base64)", "Parameters supported"]
+
+[[table]]
+page = 34
+header = ["Content Type", "Content Data", "Description"]
+
+[[figure]]
+page = 7
+box = [78, 262, 545, 500]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 13
+box = [142, 414, 470, 627]
+caption_contains = "Figure 9"
+
+[[figure]]
+page = 14
+box = [78, 460, 545, 653]
+caption_contains = "Figure 12"
+
+[[figure]]
+page = 31
+box = [78, 373, 531, 666]
+
+[[figure]]
+page = 40
+box = [125, 430, 487, 690]
+caption_contains = "Figure 60"
+
+# Running footer "U/OO/160679-20 | PP-20-0714| Aug 2020 Rev 1.0  N".
+[[absent]]
+text = "PP-20-0714| Aug 2020"
+
+[[not_heading]]
+text = "Advantages: High-confidence"
+
+[[not_heading]]
+text = "Table I: Drovorub components"
+
+[[not_heading]]
+text = "Figure 2: Example Drovorub-server configuration file"

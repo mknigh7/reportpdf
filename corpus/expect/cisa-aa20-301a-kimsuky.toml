@@ -1,0 +1,107 @@
+# Written from rendered pages of cisa-aa20-301a-kimsuky.pdf; see corpus/expect/README.md.
+# The title is printed on page 2 under the banner; the cover's "JOINT
+# CYBERSECURITY ADVISORY" competes with it, so no level is given.
+
+[[heading]]
+text = "North Korean Advanced Persistent Threat"
+
+[[heading]]
+text = "SUMMARY"
+level = 2
+
+[[heading]]
+text = "TECHNICAL DETAILS"
+level = 2
+
+[[heading]]
+text = "MITIGATIONS"
+level = 2
+
+[[heading]]
+text = "CONTACT INFORMATION"
+level = 2
+
+[[heading]]
+text = "Key Findings"
+level = 3
+
+[[heading]]
+text = "Initial Access"
+level = 3
+
+[[heading]]
+text = "Privilege Escalation"
+level = 3
+
+[[heading]]
+text = "Command and Control"
+level = 3
+
+[[heading]]
+text = "Indicators of Compromise"
+level = 3
+
+[[order]]
+phrases = ["SUMMARY", "Key Findings", "TECHNICAL DETAILS", "Initial Access", "Execution", "Persistence", "Privilege Escalation", "Defense Evasion", "Credential Access", "Discovery", "Collection", "Command and Control", "Exfiltration", "MITIGATIONS", "Indicators of Compromise", "CONTACT INFORMATION", "DISCLAIMER"]
+
+# Captions carry a superscript footnote number after the text.
+[[order]]
+phrases = ["Figure 1: Privileges set for the injection", "Figure 2: Disabled firewall values in the Registry", "Figure 3: JavaScript file, named jQuery.js", "Figure 4: Python Script targeting MacOS"]
+
+[[verbatim]]
+text = "Kimsuky employs common social engineering tactics, spearphishing, and watering hole attacks to exfiltrate desired information from victims."
+
+[[verbatim]]
+text = "Spearphishing—with a malicious attachment embedded in the email—is the most observed Kimsuky tactic"
+
+[[verbatim]]
+text = "It then saves the decrypted file to a disk with a random but hardcoded name (e.g., dfe8b437dd7c417a6d.tmp) in the user’s temporary folder"
+
+[[verbatim]]
+text = '%userprofile%\appdata\roaming\apach.{txt,log}'
+
+[[verbatim]]
+text = 'writes them to C:\Program Files\Common Files\System\Ole DB\msolui80.inc and records the active window name'
+
+# Page 13: the line breaks right after the em dash ("op=1—" / "there").
+[[verbatim]]
+text = "In the URL used recently—express[.]php?op=1—there appears to be an option range from 1 to 3."
+
+[[verbatim]]
+text = "Kimsuky’s malware constructs an 1120-bit public key and uses it to encrypt the 117-bytes buffer."
+
+[[figure]]
+page = 7
+box = [190, 280, 422, 577]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 8
+box = [138, 195, 473, 339]
+caption_contains = "Figure 2"
+
+[[figure]]
+page = 10
+box = [126, 88, 486, 363]
+caption_contains = "Figure 3"
+
+# Figure 4 is two framed screenshots over one caption; this is the upper
+# one, which also has IoU > 0.5 with the union of both.
+[[figure]]
+page = 12
+box = [68, 88, 544, 327]
+
+[[absent]]
+text = "Product ID: AA20-301A"
+
+[[absent]]
+text = "CISA | FBI | CNMF"
+
+[[not_heading]]
+text = "Callout Box:"
+
+[[not_heading]]
+text = "Table 1: Domains used by Kimsuky"
+
+[[not_heading]]
+text = "Figure 4: Python Script targeting MacOS"

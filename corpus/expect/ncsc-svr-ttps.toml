@@ -1,0 +1,64 @@
+# Written from rendered pages of ncsc-svr-ttps.pdf; see corpus/expect/README.md.
+
+[[heading]]
+text = "Further TTPs associated with SVR cyber actors"
+level = 1
+
+[[heading]]
+text = "Introduction"
+level = 2
+
+[[heading]]
+text = "Initial access"
+level = 2
+
+[[heading]]
+text = "Further CVEs in use by SVR"
+level = 3
+
+[[heading]]
+text = "Post-compromise"
+level = 2
+
+[[heading]]
+text = "Mail server persistence"
+level = 3
+
+[[heading]]
+text = "Snort rules"
+level = 3
+
+[[order]]
+phrases = ["Introduction", "Initial access", "Supply chain compromises", "Post-compromise", "Additional malware in use by SVR", "Mail server persistence", "MITRE ATT&CK", "Conclusion", "Mitigation advice", "Further guidance", "Appendix", "Snort rules", "YARA Rules", "About this document", "Disclaimer"]
+
+# Page 2 has two columns: left column then right column.
+[[order]]
+phrases = ["This report provides further details of Tactics, Techniques and Procedures (TTPs) associated with SVR cyber actors.", "Alongside this attribution, the United States’ National Security Agency (NSA)", "The SVR is Russia’s civilian foreign intelligence service.", "The SVR is a technologically sophisticated and highly capable cyber actor.", "The NCSC, NSA, CISA and CSE previously issued a joint report", "These changes included the deployment of the open-source tool Sliver in an attempt to maintain their accesses."]
+
+[[verbatim]]
+text = "The group also deployed GoldFinder, GoldMax and Sibot malware after compromising a victim via SolarWinds."
+
+[[verbatim]]
+text = "including governmental, think-tank, policy and energy targets, as well as more time-bound targeting, for example COVID-19 vaccine targeting in 2020."
+
+[[table]]
+page = 6
+header = ["Tactic", "Technique", "Procedure"]
+
+[[code]]
+text = '(?:\/(?:api|rest|drupal|wordpress))?\/signin\.php\?_=[0-9]{1,9} HTTP/";)'
+
+[[code]]
+text = "rule sliver_proxy_isNotFound_retn_cmp_uniq {"
+
+[[code]]
+text = "$ = {4889D3489948F7F94839CA????48C1E204488B0413488B4C1308}"
+
+[[not_heading]]
+text = "Network defenders should ensure that security patches are applied"
+
+[[not_heading]]
+text = "The use of the Sliver framework was likely an attempt"
+
+[[not_heading]]
+text = "UK and US governments recently"

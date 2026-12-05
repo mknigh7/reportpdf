@@ -1,0 +1,179 @@
+# Written from rendered pages of gh5.pdf; see corpus/expect/README.md.
+
+# --- Headings ---
+[[heading]]
+text = "StellarParticle Campaign: Novel Tactics and Techniques"
+level = 1
+
+[[heading]]
+text = "Credential Hopping"
+level = 2
+
+[[heading]]
+text = "Cookie Theft to Bypass MFA"
+level = 2
+
+[[heading]]
+text = "Shellbags, Falcon Telemetry and RDP Bitmap Cache"
+level = 2
+
+[[heading]]
+text = "O365 Delegated Administrator Abuse"
+level = 2
+
+[[heading]]
+text = "User Access Logging (UAL)"
+level = 2
+
+[[heading]]
+text = "TrailBlazer and GoldMax"
+level = 2
+
+[[heading]]
+text = "GoldMax (Linux variant)"
+level = 3
+
+[[heading]]
+text = "Enumeration Tools/Unique Directory Structure"
+level = 2
+
+[[heading]]
+text = "O365 Built-in Service Principal Hijacking"
+level = 2
+
+[[heading]]
+text = "Attacker-created Service Principal"
+level = 3
+
+[[heading]]
+text = "Mail.Read Service Principal Abuse"
+level = 3
+
+[[heading]]
+text = "Credential Theft Using Get-ADReplAccount"
+level = 2
+
+[[heading]]
+text = "Indicators of Compromise (IOCs)"
+level = 2
+
+# --- Code (Figure 10, Get-ADReplAccount output, pages 15-16, text layer) ---
+[[code]]
+text = "Sid: S-1-5-21-1432446722-301123485-1266542393-2012"
+
+[[code]]
+text = "Hash 06: 4e7c5ec6ffb6100f0c7f0bc57749bc93"
+
+# --- Verbatim ---
+[[verbatim]]
+text = "known history and shows that the threat actor has used the malware in post-exploitation activity targeting other platforms than Windows."
+
+[[verbatim]]
+text = "The threat actor subsequently ran the DSInternals command Get-ADReplAccount targeting two of the victim’s domains."
+
+[[verbatim]]
+text = "This now compromised company-created Service Principal had mail.read graph permissions consented on behalf of all users within the tenant."
+
+[[verbatim]]
+text = 'C:\XX\[a-z0-9]{6}\[a-z0-9]{3}\domain-2.FQDN'
+
+[[verbatim]]
+text = 'C:\Users\<user>\AppData\Local\Microsoft\Office365\Powershell\'
+
+[[verbatim]]
+text = "SELECT * FROM __InstanceModificationEvent WITHIN 60"
+
+[[verbatim]]
+text = "Get-ManagementRoleAssignment -Role ApplicationImpersonation"
+
+[[verbatim]]
+text = "http://satkas.waw[.]pl/rainloop/forecast"
+
+# --- Order across main sections ---
+[[order]]
+phrases = ["Cookie Theft to Bypass MFA", "User Access Logging (UAL)", "TrailBlazer and GoldMax", "Enumeration Tools/Unique Directory Structure", "O365 Built-in Service Principal Hijacking", "Remote Tasklist", "Credential Theft Using Get-ADReplAccount", "Close Out", "MITRE ATT&CK Framework", "Indicators of Compromise (IOCs)"]
+
+# --- Figures (raster images; Figures 2, 5, 6, 7, 8, 9 are screenshots of text) ---
+[[figure]]
+page = 1
+box = [58, 126, 537, 441]
+
+[[figure]]
+page = 2
+box = [58, 706, 537, 782]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 4
+box = [83, 116, 512, 186]
+caption_contains = "Figure 2"
+
+[[figure]]
+page = 4
+box = [58, 307, 537, 554]
+caption_contains = "Figure 3"
+
+[[figure]]
+page = 5
+box = [136, 42, 459, 252]
+caption_contains = "Figure 4"
+
+[[figure]]
+page = 7
+box = [83, 726, 512, 758]
+caption_contains = "Figure 5"
+
+[[figure]]
+page = 11
+box = [83, 116, 512, 152]
+caption_contains = "Figure 6"
+
+[[figure]]
+page = 11
+box = [83, 226, 512, 262]
+caption_contains = "Figure 7"
+
+[[figure]]
+page = 11
+box = [83, 367, 512, 416]
+caption_contains = "Figure 8"
+
+[[figure]]
+page = 13
+box = [83, 42, 512, 89]
+caption_contains = "Figure 9"
+
+# --- Tables ---
+[[table]]
+page = 18
+header = ["Tactic", "Technique", "Observable"]
+
+[[table]]
+page = 20
+header = ["Indicator", "Details"]
+
+# --- Furniture (browser-print page counters) ---
+[[absent]]
+text = "1/21"
+
+[[absent]]
+text = "15/21"
+
+[[absent]]
+text = "21/21"
+
+# --- Not headings ---
+[[not_heading]]
+text = "Figure 10. Get-ADReplAccount example output"
+
+[[not_heading]]
+text = "Table 1. TrailBlazer WMI Persistence"
+
+[[not_heading]]
+text = "Key Credentials:"
+
+[[not_heading]]
+text = "CrowdStrike Services - CrowdStrike Intelligence"
+
+[[not_heading]]
+text = "Below is an example of how a threat actor performs credential hopping"

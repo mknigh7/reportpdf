@@ -1,0 +1,75 @@
+# Written from rendered pages of groupib-dark-pink.pdf; see corpus/expect/README.md.
+#
+# The figures of this print are missing: every "Figure N:" caption sits over
+# blank space and the PDF holds no raster images, so there are no figure
+# checks.
+
+[[heading]]
+text = "Dark Pink APT unleashes malware for deeper and more sinister intrusions in the Asia-Pacific and Europe"
+level = 1
+
+[[heading]]
+text = "Introduction"
+
+[[heading]]
+text = "Kill Chain 1: All-inclusive ISO"
+
+[[heading]]
+text = "Reconnaissance and lateral movement"
+
+[[heading]]
+text = "TelePowerBot"
+
+[[heading]]
+text = "APPENDIX B. PowerShell script to later movement over removable device"
+
+[[order]]
+phrases = ["Acknowledgements", "Introduction", "Key findings", "Kill Chain", "Reconnaissance and lateral movement", "Commands", "Conclusion", "Recommendations", "Indicators of compromise", "APPENDIX A. TelePowerBot"]
+
+# Monospace code blocks, pages 6, 15 and 19.
+[[code]]
+text = 'forfiles.exe /p %system32% /m notepad.exe /c "cmd.exe /c whoami >>'
+
+[[code]]
+text = "$graphics = [Drawing.Graphics]::FromImage($image)"
+
+[[code]]
+text = '[System.Net.ServicePointManager]::SecurityProtocol=@("Tls12","Tls11","Tls","Ssl3")'
+
+# Sentence split across pages 1 and 2 at a hyphen ("Group-" / "IB’s").
+[[verbatim]]
+text = "In line with Group-IB’s zero tolerance policy to cybercrime, confirmed and potential victims of Dark Pink were issued proactive notifications"
+
+# Line-end hyphen "sector-" / "leading", page 1.
+[[verbatim]]
+text = "Group-IB’s sector-leading Threat Intelligence uncovered seven confirmed attacks by Dark Pink"
+
+# Debug path printed on its own line in body font, page 12.
+[[verbatim]]
+text = 'C:\Users\build\source\repos\CtealWebCredential\Release\CtealWebCredential.pdb'
+
+[[verbatim]]
+text = 'HKCU:\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon\Shell'
+
+# Browser print furniture.
+[[absent]]
+text = "1/12/24, 5:26 PM"
+
+[[absent]]
+text = "Europe | Group-IB Blog"
+
+[[absent]]
+text = "https://www.group-ib.com/blog/dark-pink-apt/"
+
+[[absent]]
+text = "19/22"
+
+# Centered captions over empty space, and bold lead-ins in the IOC section.
+[[not_heading]]
+text = "Figure 2: Dark Pink APT timeline and targets"
+
+[[not_heading]]
+text = "Figure 10: Snippet of code inside XML file"
+
+[[not_heading]]
+text = "File indicators"

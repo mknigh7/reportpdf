@@ -1,0 +1,152 @@
+# Written from rendered pages of fsecure-cosmicduke.pdf; see corpus/expect/README.md.
+# No monospace code blocks (the RC4 code on page 9 is a raster screenshot).
+# Bullets are a symbol font: the text layer shows them as "y".
+
+[[heading]]
+text = "COSMICDUKE"
+level = 1
+
+[[heading]]
+text = "INTRODUCTION"
+level = 2
+
+[[heading]]
+text = "TECHNICAL DETAILS"
+level = 2
+
+[[heading]]
+text = "APPENDIX A | SAMPLES"
+level = 2
+
+[[heading]]
+text = "APPENDIX B | SERVERS"
+level = 2
+
+[[heading]]
+text = "SCOPE"
+level = 3
+
+[[heading]]
+text = "DATA TRANSMISSION"
+level = 3
+
+[[heading]]
+text = "DROPPER: RLO"
+level = 3
+
+[[heading]]
+text = "LOADER: MINIDUKE 3RD STAGE"
+level = 3
+
+[[heading]]
+text = "MAIN COMPONENT: INFO-STEALER"
+level = 3
+
+[[heading]]
+text = "RC4 ENCRYPTION"
+level = 3
+
+# Smaller medium-weight caps under a level-3 section.
+[[heading]]
+text = "DOCUMENT-BASED EXPLOIT"
+level = 4
+
+[[heading]]
+text = "LEGACY CREDENTIALS AND FTP FOLDER STRUCTURE"
+level = 4
+
+[[order]]
+phrases = ["INTRODUCTION", "SCOPE", "ARRIVAL", "DOCUMENT-BASED EXPLOIT", "SOCIAL ENGINEERING", "DATA THEFT", "DATA TRANSMISSION", "TECHNICAL DETAILS", "DROPPER: RLO", "DROPPER: DECOYS", "LOADER: MINIDUKE 3RD STAGE", "MAIN COMPONENT: INFO-STEALER", "PASSWORD STEALING", "CERTIFICATE STEALING", "KEY LOGGER", "RC4 ENCRYPTION", "SAMPLES COMPARISON", "COMPILATION TIMELINE", "INFO-STEALER GROUPING", "APPENDIX A | SAMPLES", "APPENDIX B | SERVERS"]
+
+# Page 2: two columns; the text layer holds the right column first.
+[[order]]
+phrases = ["In early 2013, the MiniDuke malware was discovered in use in a series of attacks against NATO and European government agencies.", "CosmicDuke infections start by tricking victims into opening either a PDF file", "F-Secure has detections for all the different malicious components", "We have seen dozens of Cosmu samples that share code with MiniDuke."]
+
+# Page 3: left column (Arrival .. Social Engineering), then right column.
+[[order]]
+phrases = ["make an educated guess.", "exploits and social engineering.", "the malware simply straightaway exploits the vulnerability.", "silently installed and executed on the system.", "CosmicDuke’s primary purpose is to steal information.", "A list of the servers CosmicDuke malware connects to is on page 15."]
+
+# Page 2: this paragraph continues from the foot of the left column to
+# the top of the right column.
+[[verbatim]]
+text = "stealers for a variety of popular chat, email and web browsing programs."
+
+# Page 6: "CVE-2011-" ends a printed line.
+[[verbatim]]
+text = "The code used by CosmicDuke to exploit the CVE-2011-0611 vulnerability appears to be derived from this"
+
+# Page 11: "2012-11-" ends a printed line.
+[[verbatim]]
+text = "The majority of the loaders were compiled on 2012-11-13, though one was compiled on 2012-12-04"
+
+[[verbatim]]
+text = 'reads the path of the actual malware binary from registry (key HKLM\Software\JavaSoft, value Supplement) and starts the malware'
+
+[[verbatim]]
+text = "7803f160af428bcfb4b9ea2aba07886f232cde4e"
+
+[[verbatim]]
+text = 'AdjustKernelTableFromSSDTSpace2\x00'
+
+[[verbatim]]
+text = "pHG5AS4deKLil9ADdR2BcA1hTNm0FQz3"
+
+[[verbatim]]
+text = 'c:\botgenstudio\generations\8f1777b0\bin\Bot.pdb'
+
+[[verbatim]]
+text = "fecdba1d903a51499a3953b4df1d850fbd5438bd"
+
+[[table]]
+page = 15
+header = ["IP Address", "Sample Group", "Country", "Protocol", "Live in June 2014?"]
+
+# Figure 1: vector diagram of the chain of action.
+[[figure]]
+page = 2
+box = [70, 125, 520, 262]
+
+# Image 1: raster screenshot of the dropper folder.
+[[figure]]
+page = 4
+box = [86, 335, 519, 440]
+
+# Image 6: raster screenshot of the decoy web page.
+[[figure]]
+page = 5
+box = [42, 592, 318, 798]
+
+# Figure 4: vector milestone chart.
+[[figure]]
+page = 6
+box = [300, 405, 556, 642]
+
+# Figure 5: raster screenshot of the Python RC4 code.
+[[figure]]
+page = 9
+box = [292, 117, 574, 355]
+
+# Figure 6: vector timeline filling the page.
+[[figure]]
+page = 10
+box = [50, 125, 550, 770]
+
+# Figure 7: vector diagram of info-stealer groups and servers.
+[[figure]]
+page = 11
+box = [55, 140, 545, 455]
+
+# Running header on pages 2-15.
+[[absent]]
+text = "COSMICDUKE COSMU WITH A TWIST OF MINIDUKE"
+
+[[not_heading]]
+text = "FIGURE 1: SIMPLIFIED OVERVIEW OF COSMICDUKE’S CHAIN OF ACTION"
+
+# Bold line on page 7.
+[[not_heading]]
+text = "SHA1: b072577447cdf3936d95e612057e510dd3435963."
+
+# Figure 7 legend, bold caps.
+[[not_heading]]
+text = "LIVE IN JUNE 2014"

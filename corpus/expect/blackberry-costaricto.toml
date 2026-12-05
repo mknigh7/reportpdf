@@ -1,0 +1,82 @@
+# Written from rendered pages of blackberry-costaricto.pdf; see corpus/expect/README.md.
+
+[[heading]]
+text = "The CostaRicto Campaign: Cyber-Espionage Outsourced"
+level = 1
+
+[[heading]]
+text = "Targeting"
+
+[[heading]]
+text = "Delivery"
+
+[[heading]]
+text = "Toolset"
+
+[[heading]]
+text = "CostaBricks Loader (x86)"
+
+[[heading]]
+text = "Command and Control (C2)"
+
+[[heading]]
+text = "Conclusions"
+
+[[heading]]
+text = "Indicators of Compromise (IoCs):"
+
+[[order]]
+phrases = ["Targeting", "Delivery", "Toolset", "SombRAT Backdoor", "Backdoor Commands", "Timeline", "Conclusions", "Indicators of Compromise", "Yara Hunting Rules:", "IDAPython Scripts:"]
+
+[[code]]
+text = 'fout = "%s_decoded" %(fin)'
+
+[[code]]
+text = 'pdb_string = "C:\\Projects\\Sombra\\_Bin\\x64\\Release\\Sombra.pdb"'
+
+[[verbatim]]
+text = "It implements a simple custom-built virtual machine mechanism that will execute an embedded bytecode to decode and inject the payload into memory."
+
+[[verbatim]]
+text = "the SombRAT domain akams[.]in was at the time of attack registered to the same IP address as the phishing domain mail.kub-gas[.]com"
+
+[[table]]
+page = 4
+header = ["File Name", "Function"]
+
+[[table]]
+page = 26
+header = ["Indicator", "Type", "Description"]
+
+[[table]]
+page = 28
+header = ["Tactic", "ID", "Name", "Description"]
+
+[[figure]]
+page = 12
+box = [140, 56, 472, 420]
+caption_contains = "Figure 8"
+
+[[figure]]
+page = 13
+box = [54, 56, 558, 634]
+caption_contains = "Figure 9"
+
+[[figure]]
+page = 24
+box = [93, 56, 519, 743]
+
+[[absent]]
+text = "https://blogs.blackberry.com/en/2020/11/the-costaricto-campaign-cyber-espionage-outsourced"
+
+[[absent]]
+text = "11/13/2020"
+
+[[absent]]
+text = "17/36"
+
+[[not_heading]]
+text = "Figure 8: Payload decoding algorithm"
+
+[[not_heading]]
+text = "RESEARCH & INTELLIGENCE / 11.12.20"

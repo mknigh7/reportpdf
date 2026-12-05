@@ -1,0 +1,436 @@
+# Evaluation corpus. The PDFs themselves are not committed (they are other
+# people's copyrighted work); tools/fetch_corpus.py downloads them into
+# corpus/pdf/ and verifies each SHA-256.
+#
+# split: "dev" or "held_out" (spec 9.1), assigned explicitly per document.
+# Until 2026-11-11 the split followed the hash rule (held out when the first
+# byte of the SHA-256 is under 0x55; seed documents dev). On 2026-11-11 the
+# owner retired that held-out set: its ten documents moved to dev (their
+# notes say "held out until 2026-11-11") and ten new documents, chosen by
+# hand and listed at the end, became the held-out set. The hash rule no
+# longer decides the split.
+
+[[document]]
+name = "gh1"
+seed = true
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2022/2022.11.02.RomCom_Ukraine_UK/RomCom%20Threat%20Actor%20Abuses%20KeePass%20and%20SolarWinds%20to%20Target%20Ukraine%20and%20Potentially%20the%20United%20Kingdom.pdf"
+sha256 = "df335727fd43f9a33acac859ec6a8b7d1c0c4a719e0ab0df68aadfc99a616b90"
+notes = "Browser print of a vendor blog; Georgia body"
+
+[[document]]
+name = "gh2"
+seed = true
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2022/2022.03.23.Kazakhstan_APT/telecom_research_en.pdf"
+sha256 = "c2dca642d74c4a4fe889d472218d70f6ea467179fc1e5186eb94978c60c1ccc6"
+notes = "Long research report; much Courier New code"
+
+[[document]]
+name = "gh3"
+seed = true
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2023/2023.08.24_Flax_Typhoon/Flax%20Typhoon%20using%20legitimate%20software%20to%20quietly%20access%20Taiwanese%20organizations%20_%20Microsoft%20Security%20Blog.pdf"
+sha256 = "b831f4b371343d0cdae3088ec0b88c733d87b261b4c8df98ba7b68a04cf04e44"
+notes = "Browser print; Menlo code blocks; tables"
+
+[[document]]
+name = "gh4"
+seed = true
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2024/2024.06.24_Chinese_State-Sponsored_Taiwanese/cta-cn-2024-0624.pdf"
+sha256 = "7a16d6d2939c86b7a8d191209125ce5e1f3f5c8e84af3812e9e0f9dbbed0210a"
+notes = "Designed vendor report; US Letter"
+
+[[document]]
+name = "gh5"
+seed = true
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2022/2022.01.27.APT29_StellarParticle/APT29_StellarParticle-Campaing_CrowdStrike.pdf"
+sha256 = "bbb83691a988feadcc73e33c1a60a5aa5c8659ae6105080aa68405a2cdf3b222"
+notes = "Browser print; Liberation Mono code"
+
+[[document]]
+name = "ic3"
+seed = true
+split = "dev"
+url = "https://www.ic3.gov/Media/News/2024/240207.pdf"
+sha256 = "cc52cb97e7623e4cec977858b36ac64014e2321c6fe6a56506249fca59ce7b61"
+notes = "Government advisory; nominal font size 1.0; many tables; Consolas without fixed-pitch flag"
+
+[[document]]
+name = "ncsc-apt29-vaccine"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2020/2020.07.16.apt29-targets-covid-19-vaccine-development/Advisory-APT29-targets-COVID-19-vaccine-development.pdf"
+sha256 = "7431bf7fc072bb4faf99fe4ca53874b36626e37e593e82284ad544febf0f6bbf"
+tagged = true
+pages = 14
+notes = "NCSC/CSE/NSA advisory; Courier New code"
+
+[[document]]
+name = "cisa-mar-taidoor"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2020/2020.08.03.TAIDOOR/MAR-10292089-1.v2%20%E2%80%93%20Chinese%20Remote%20Access%20Trojan_%20TAIDOOR%20_%20CISA.pdf"
+sha256 = "524854da401e8ba6b084bd82020fb458f7081bd45f7bf1bb474e3e4980fce8f5"
+tagged = true
+pages = 27
+notes = "CISA malware analysis report, browser print; held out until 2026-11-11"
+
+[[document]]
+name = "nsa-fbi-drovorub"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2020/2020.08.13.Russian_GRU_85th_GTsSS/CSA_DROVORUB_RUSSIAN_GRU_MALWARE_AUG_2020.PDF"
+sha256 = "479d42b197787b191c832cee87b20dc402c6abbc9f14f0146fcdb50d5e1e4c13"
+tagged = true
+pages = 45
+notes = "NSA/FBI advisory; long; Courier code; held out until 2026-11-11"
+
+[[document]]
+name = "cisa-aa20-301a-kimsuky"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2020/2020.10.27_AA20-301A.North_Korean_APT/TLP-WHITE_AA20-301A_North_Korean_APT_Focus_Kimsuky.pdf"
+sha256 = "29d0160966b368e90d451c4e980d4b6a49f0d82576f8863c0ed9ef21f1a6265a"
+tagged = true
+pages = 15
+notes = "CISA advisory; Consolas code; held out until 2026-11-11"
+
+[[document]]
+name = "cisa-aa20-336a"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2020/2020.12.01.APT_US_Think_Tanks/AA20-336A-APT_Actors_Targeting_US_ThinkTanks.pdf"
+sha256 = "a39edfccd563f6ce0204a7634db2b11462eae2e3b71a32f4165460244abbab43"
+tagged = true
+pages = 8
+notes = "CISA advisory"
+
+[[document]]
+name = "ncsc-svr-ttps"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2021/2021.05.07.SVR_TTPs/Advisory%20Further%20TTPs%20associated%20with%20SVR%20cyber%20actors.pdf"
+sha256 = "ddb749eb9903ba21fd0e569f8f1aaad602a69999c153f334acd0c968f9b68f03"
+tagged = true
+pages = 14
+notes = "NCSC advisory; Consolas code"
+
+[[document]]
+name = "cisa-apt40-ttps"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2021/2021.07.19.APT40_TTP/CSA_TTPs-of-Indicted-APT40-Actors-Associated-with-China-MSS-Hainan-State-Security-Department.pdf"
+sha256 = "160796542b39ab422f12128972583f4ae453a4a3003bd8d7bae37bc835468933"
+tagged = true
+pages = 14
+notes = "CISA/FBI advisory; two-column pages; code; held out until 2026-11-11"
+
+[[document]]
+name = "root9b-sofacy"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2015/2015.05.12.Sofacy_root9B/R9b_FSOFACY_0.pdf"
+sha256 = "d2158d80c8ceafb45d7ce1a85fb84883e0cf8290848c5ee748023877230f3bdc"
+tagged = true
+pages = 11
+notes = "Vendor report; two-column"
+
+[[document]]
+name = "fsecure-cosmicduke"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2014/2014.09.18.COSMICDUKE/cosmicduke_whitepaper.pdf"
+sha256 = "31b467652f6d205a87d2c63038b474fbee48eec6b08231705f396ff1aae1167f"
+tagged = false
+pages = 16
+notes = "Vendor whitepaper; two-column; held out until 2026-11-11"
+
+[[document]]
+name = "fireeye-world-war-c"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2013/2013.04.07_WORLD_WAR_C/fireeye-wwc-report_en.pdf"
+sha256 = "10513ef79ee38b55325b8cb398cf19640c6c1277a17acf3f42c21527246807a0"
+tagged = true
+pages = 22
+notes = "Vendor report; two-column; held out until 2026-11-11"
+
+[[document]]
+name = "pwc-cloud-hopper"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2017/2017.04.06.Operation_Cloud_Hopper/cloud-hopper-report-final-upda_72977.pdf"
+sha256 = "2a90e9c89e2655f4d68585f9628075f87ffe0af47f3ad29e40feafcfb56cba46"
+tagged = true
+pages = 25
+notes = "Vendor report; two-column; held out until 2026-11-11"
+
+[[document]]
+name = "fireeye-saffron-rose"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2013/2013.00.00.OPERATION_SAFFRON_ROSE/rpt-operation-saffron-rose.pdf"
+sha256 = "3fba235ae504212d9bebb66c4797827233cccb1810d366913da350550e307274"
+tagged = true
+pages = 20
+notes = "Vendor report; two-column; Courier code; held out until 2026-11-11"
+
+[[document]]
+name = "eset-apt-activity-q2-2023"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/Report/ESET/eset-apt-activity-report-q2-2023-q3-2023.pdf"
+sha256 = "e6d1090850f10ebc3c7424384e7fc209d04b5cdda4d17b7b0cdaebd48fea23e5"
+tagged = false
+pages = 24
+notes = "Vendor report; landscape slides with three-column pages; mono code"
+
+[[document]]
+name = "eset-evasive-panda"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2024/2024.03.07_Evasive_Panda/Evasive%20Panda%20leverages%20Monlam%20Festival%20to%20target%20Tibetans.pdf"
+sha256 = "bde4b25954c8349d305ae1dd175ff8dcbc4707f0cac751d7fa2bd2b1e16a2309"
+tagged = true
+pages = 15
+notes = "Browser print of a vendor blog; one column"
+
+[[document]]
+name = "paloalto-musical-chairs"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2015/2015.09.08.musical-chairs-multi-year-campaign-involving-new-variant-of-gh0st-malware/PaloAlto.musical-chairs-multi-year-campaign-involving-new-variant-of-gh0st-malware.pdf"
+sha256 = "a2c0a0f2260fef830175518af28af203e7b77cebd29a83485ce20528eefa44e0"
+tagged = false
+pages = 8
+notes = "Browser print; Monaco code"
+
+[[document]]
+name = "trendmicro-blackgear"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2016/2016.10.27.BLACKGEAR_Espionage_Campaign_Evolves/TrendLabs%20Security%20Intelligence%20BlogBLACKGEAR%20Espionage%20Campaign%20Evolves%2C%20Adds%20Japan%20To%20Target%20List%20-%20TrendLabs%20Security%20Intelligence%20Blog.pdf"
+sha256 = "13712113f70a0fe17d631a2b61dede48a099128b68718fa11bcc504db6b07d14"
+tagged = false
+pages = 11
+notes = "Browser print; Courier code; held out until 2026-11-11"
+
+[[document]]
+name = "paloalto-gamaredon"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2017/2017.02.27.gamaredon-group-toolset-evolution/The%20Gamaredon%20Group%20Toolset%20Evolution%20-%20Palo%20Alto%20Networks%20Blog.pdf"
+sha256 = "8744de45baa231523f4a2476b122caf01e258720c83adc6706be7aa3eb2bd205"
+tagged = false
+pages = 15
+notes = "Browser print; Monaco code"
+
+[[document]]
+name = "badcyber-polish-banks"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2017/2017.02.03.several-polish-banks-hacked/Several%20Polish%20banks%20hacked%2C%20information%20stolen%20by%20unknown%20attackers%20%E2%80%93%20BadCyber.pdf"
+sha256 = "abb4c9c05d4e6beabb08807b194a8c1d7826bcc7d21042ca134e0abc60e13908"
+tagged = false
+pages = 12
+notes = "Browser print; Inconsolata code"
+
+[[document]]
+name = "netlab-dacls"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2019/2019.12.17.Dacls_RAT/Dacls%2C%20the%20Dual%20platform%20RAT.pdf"
+sha256 = "34cef0ac3cf18367e7882d80e065191196d49e8ab967ba00aafd48143a9149ca"
+tagged = false
+pages = 23
+notes = "Browser print; Menlo code; held out until 2026-11-11"
+
+[[document]]
+name = "microsoft-volt-typhoon"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2023/2023.05.24.Volt_Typhoon/Volt%20Typhoon%20targets%20US%20critical%20infrastructure%20with%20living-off-the-land%20techniques%20_%20Microsoft%20Security%20Blog.pdf"
+sha256 = "cfb8e51d183f42cfa0ffcb8d1e2234039819dbd100c25776452240f621b46567"
+tagged = true
+pages = 10
+notes = "Browser print; Menlo code"
+
+[[document]]
+name = "groupib-dark-pink"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2023/2023.01.11.Dark_Pink_APT/Dark%20Pink%20APT%20unleashes%20malware%20for%20deeper%20and%20more%20sinister%20intrusions%20in%20the%20Asia-Pacific%20and%20Europe%20_%20Group-IB%20Blog.pdf"
+sha256 = "5b074cdbae86e33effbd09795bebcde125e3b90f909310a4e0266d4d90315997"
+tagged = true
+pages = 22
+notes = "Browser print; Menlo code"
+
+[[document]]
+name = "asert-donot"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2018/2018.03.08.donot-team-leverages-new-modular/Donot%20Team%20in%20South%20Asia.pdf"
+sha256 = "bda3c6f10775d354e5f8e01834114daaa2be4b07b25639f913f7455b0f48b2ab"
+tagged = false
+pages = 23
+notes = "Browser print"
+
+[[document]]
+name = "blackberry-costaricto"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2020/2020.11.12.CostaRicto_Campaign/The%20CostaRicto%20Campaign_%20Cyber-Espionage%20Outsourced.pdf"
+sha256 = "9eb2d96ee4946d64ca28df4a68c5996b135f764e3fee64aa49f5f45b50b93bda"
+tagged = true
+pages = 36
+notes = "Browser print"
+
+[[document]]
+name = "fireeye-apt10-japan"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2018/2018.09.13.APT10_Targeting_Japanese/APT10%20Targeting%20Japanese%20Corporations%20Using%20Updated%20TTPs.pdf"
+sha256 = "bef33d965549edca8659c072568c3975e926070c378514f5258ae345cfe56954"
+tagged = false
+pages = 9
+notes = "Browser print"
+
+[[document]]
+name = "bitdefender-miniduke"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2013/2013.04.21.MiniDuke/MiniDuke_Paper_Final.pdf"
+sha256 = "94412c2da2acee35a20f43b42f8e2d0e0b3a320c559e657f93aac48610674c74"
+tagged = true
+pages = 35
+notes = "Bitdefender paper (in the Kaspersky folder of the collection); Consolas and Courier code"
+
+[[document]]
+name = "rsa-shell-crew"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2014/2014.01.21.Shell_Crew/h12756-wp-shell-crew.pdf"
+sha256 = "e12bc65be7561de3b81eaa6ed20331ceadb6848b1f7d3c3b149248e61e8e61df"
+tagged = true
+pages = 42
+notes = "Vendor whitepaper; Courier code"
+
+# Held-out set from 2026-11-11, chosen by hand (not by the hash rule) for
+# publishers and years the dev set lacks. Selected from page counts and
+# structure-tree statistics only; never converted for inspection.
+
+[[document]]
+name = "symantec-hydraq"
+seed = false
+split = "held_out"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2010/2010.03.14.Hydraq/in-depth_analysis_of_hydraq_final_231538.pdf"
+sha256 = "24ffe9f953394ae408765b1c5d762112ddd43b66de810f0f9df19ddbc3f463df"
+tagged = false
+pages = 37
+notes = "Symantec analysis (2010); Apple Pages export"
+
+[[document]]
+name = "mcafee-night-dragon"
+seed = false
+split = "held_out"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2011/2011.02.10.Night_Dragon/wp-global-energy-cyberattacks-night-dragon.pdf"
+sha256 = "b7de05155999cadc77bc515925316a3e46d50cfddd5dc908988a3c8d262982f2"
+tagged = true
+pages = 19
+notes = "McAfee white paper (2011); InDesign export"
+
+[[document]]
+name = "kaspersky-gauss"
+seed = false
+split = "held_out"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2012/2012.08.09.Gauss/kaspersky-lab-gauss.pdf"
+sha256 = "bbebb7033c451148fedf37a8faefc42a43a3920590b7d1ede08a0dcfc685b290"
+tagged = false
+pages = 48
+notes = "Kaspersky Lab report (2012); InDesign export"
+
+[[document]]
+name = "citizenlab-finfisher-bahrain"
+seed = false
+split = "held_out"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2012/2012.07.25.FinFisher_Spy_Kit/From-Bahrain-With-Love-FinFishers-Spy-Kit-Exposed.pdf"
+sha256 = "d63a918143b145819e745cd0863e039c0a8f9cdd3ac6c93921bb872641cea090"
+tagged = true
+pages = 21
+notes = "Citizen Lab report (2012); Word export"
+
+[[document]]
+name = "uscert-ta14-353a"
+seed = false
+split = "held_out"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2014/2014.12.19.Targeted_Destructive_Malware/TA14-353A_wiper.pdf"
+sha256 = "5aea7285dc09cfca2ef62a427f831df264ddcb2ea2acc19bec9d8e18eef4cb5e"
+tagged = false
+pages = 12
+notes = "US-CERT alert TA14-353A (2014); Safari print"
+
+[[document]]
+name = "uscert-ta18-074a"
+seed = false
+split = "held_out"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2018/2018.03.15.Russian_Government_Cyber_Activity_TA18-074A/Russian_Government_Cyber_Activity.pdf"
+sha256 = "31302bd930a74200bcb0520b26a93139a0458bcf40a89cba41ed483ff5134b1a"
+tagged = false
+pages = 19
+notes = "US-CERT alert TA18-074A (2018); browser print"
+
+[[document]]
+name = "anssi-certfr-2019-cti-005"
+seed = false
+split = "held_out"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2019/2019.10.07.Supply_Chain_Attacks/CERTFR-2019-CTI-005.pdf"
+sha256 = "382bf101e724ec720b2c430c3a58180babb3f7182f18a9c443aad79762d7a37b"
+tagged = false
+pages = 8
+notes = "ANSSI CERT-FR report (2019); LaTeX (xdvipdfmx)"
+
+[[document]]
+name = "jpcert-gh0sttimes"
+seed = false
+split = "held_out"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2021/2021.10.04.Gh0stTimes_BlackTech/Malware%20Gh0stTimes%20Used%20by%20BlackTech%20-%20JPCERT_CC%20Eyes%20_%20JPCERT%20Coordination%20Center%20official%20Blog.pdf"
+sha256 = "90054915c64410ccae580831984fe9bb844dcb48a077aca4be3f484bc605f1d8"
+tagged = true
+pages = 11
+notes = "JPCERT/CC blog (2021); browser print"
+
+[[document]]
+name = "checkpoint-twisted-panda"
+seed = false
+split = "held_out"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2022/2022.05.19.Twisted_Panda/Twisted%20Panda_%20Chinese%20APT%20espionage%20operation%20against%20Russian%E2%80%99s%20state-owned%20defense%20institutes%20-%20Check%20Point%20Research.pdf"
+sha256 = "d1cad565a12b86ef6e734fa4d6b354dc5087632438fe2d89fabf5645d8d67523"
+tagged = true
+pages = 30
+notes = "Check Point Research blog (2022); browser print"
+
+[[document]]
+name = "volexity-uta0178"
+seed = false
+split = "held_out"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2024/2024.01.10.Active_Exploitation_UTA0178/Active%20Exploitation%20of%20Two%20Zero-Day%20Vulnerabilities%20in%20Ivanti%20Connect%20Secure%20VPN%20_%20Volexity.pdf"
+sha256 = "8ea9924d2f7f72c8186a3e3b5913c48100bab76b315241ce2e342c91b0433516"
+tagged = true
+pages = 10
+notes = "Volexity blog (2024); browser print"
+
+# Added to dev on 2026-11-11 after the new held-out set showed conservation
+# failures on a LaTeX (xdvipdfmx) document: a dev document from the same
+# toolchain, so the general cause can be found without opening held-out output.
+[[document]]
+name = "anssi-certfr-2020-cti-008"
+seed = false
+split = "dev"
+url = "https://raw.githubusercontent.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections/master/2020/2020.07.17.DRIDEX/CERTFR-2020-CTI-008.pdf"
+sha256 = "426dfdd92aee4631f522b6b04073c222b086f4f20f960d2a4d71d1968a6c4ab5"
+tagged = false
+pages = 24
+notes = "ANSSI CERT-FR report (2020); LaTeX (xdvipdfmx)"

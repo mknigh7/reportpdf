@@ -1,0 +1,109 @@
+# Written from rendered pages of netlab-dacls.pdf; see corpus/expect/README.md.
+
+# The title is printed at about the same size as the top section headings,
+# set apart by the dashed rule under it; the running header repeats it.
+[[heading]]
+text = "Dacls, the Dual platform RAT"
+level = 1
+
+[[heading]]
+text = "Background"
+level = 2
+
+[[heading]]
+text = "The links between Lazarus Group and Dacls RAT"
+level = 2
+
+[[heading]]
+text = "Reverse analysis"
+level = 2
+
+[[heading]]
+text = "Suggestions"
+level = 2
+
+# Pages 2 and 4: printed smaller than "Reverse analysis", under it.
+[[heading]]
+text = "Log Collector sample"
+level = 3
+
+[[heading]]
+text = "Linux.Dacls sample"
+level = 3
+
+# Printed with the misspelling "memcahce".
+[[heading]]
+text = "Configuration file .memcahce"
+
+[[heading]]
+text = "Reverse P2P plugin"
+
+[[order]]
+phrases = ["Background", "The links between Lazarus Group and Dacls RAT", "Dacls overview", "Downloader server", "Reverse analysis", "Log Collector sample", "Linux.Dacls sample", "Initialization", "Configuration file .memcahce", "C2 protocol", "C2 instruction code table", "Plug-in module", "Process plugin", "Test plugin", "Reverse P2P plugin", "LogSend plugin", "Suggestions", "Contact us", "IoC list"]
+
+[[verbatim]]
+text = "At first glance, it seems to be just another one of the regular botnets, but we soon realized this is something with potential link to the Lazarus Group."
+
+[[verbatim]]
+text = "The Win32.Dacls plug-in module is dynamically loaded through a remote URL, and the Linux version of the plug-in is compiled directly in the Bot program."
+
+# Page 16: the first printed line of this paragraph ends early after "it";
+# it is still one paragraph.
+[[verbatim]]
+text = "C2 Connection Proxy, it directs network traffic between bots and C2 to avoid direct connections to their infrastructure."
+
+[[verbatim]]
+text = "6de65fc57a4428ad7e262e980a7f6cc7"
+
+[[verbatim]]
+text = '{"result":"ok"}'
+
+# Monospace blocks: MD5 list (p2), struct (p6), HTTP request and IP rules
+# (p18), URL list (p23).
+[[code]]
+text = "MD5 (rdata.dat) = bea49839390e4f1eb3cb38d0fcaf897e //Windows Dacls Bot"
+
+[[code]]
+text = "struct_plugin_cfg_data plug_cfg_data_list[15];"
+
+[[code]]
+text = "Content-Type: application/x-www-form-urlencoded"
+
+[[code]]
+text = "rule2: part1 == 172 and (part2 <= 15 or part2 > 31)"
+
+[[code]]
+text = "http://www.areac-agr.com/cms/wp-content/uploads/2015/12/rdata.dat"
+
+[[table]]
+page = 7
+header = ["Cmd", "Direction", "Encrypted", "Description"]
+
+[[table]]
+page = 10
+header = ["INSTRUCTION 1", "INSTRUCTION 2", "MODE", "UNKNOWN"]
+
+[[figure]]
+page = 5
+box = [59, 56, 536, 520]
+
+[[figure]]
+page = 7
+box = [59, 157, 536, 327]
+
+[[figure]]
+page = 17
+box = [59, 84, 536, 548]
+
+# Running footer (URL + page count) and header date.
+[[absent]]
+text = "https://blog.netlab.360.com/dacls"
+
+[[absent]]
+text = "1/9/2020"
+
+[[not_heading]]
+text = "C2 instruction list for the Bot main logic part"
+
+[[not_heading]]
+text = "MD5: 982bf527b9fe16205fea606d1beed7fa"

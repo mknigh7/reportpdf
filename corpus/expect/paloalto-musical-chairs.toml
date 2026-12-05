@@ -1,0 +1,72 @@
+# Written from rendered pages of paloalto-musical-chairs.pdf; see corpus/expect/README.md.
+#
+# Note: the title and the section headings (TRACKING THE GHOST, SPREADING THE
+# GHOST, INFRASTRUCTURE, PIANO GHOST, DETECTION AND PREVENTION) are drawn in a
+# font with no Unicode mapping, so PDFium's text layer is empty there. They are
+# not written as heading checks; the order check below runs over body phrases
+# that open each section instead.
+
+[[verbatim]]
+text = "Thus far Unit 42 has identified 32 different Gh0st samples connecting to this server dating back to July of 2013."
+
+[[verbatim]]
+text = "He states that all of his contacts received one of the “self-view” phishing e-mails after his system was compromised."
+
+[[verbatim]]
+text = '“HKCU\Software\Microsoft\Windows\CurrentVersion\Run” with the key “nvidiake”'
+
+[[verbatim]]
+text = "SHA256: 32026e702cff8fd3f113473ea2698eab0ca181aa2d0fd0e8802e31aa3befa94a"
+
+[[verbatim]]
+text = "Reset of SSDT to remove existing hooks"
+
+[[code]]
+text = 'rundll32.exe c:\microsoft\lib\ke\Piano.dll mystart'
+
+[[code]]
+text = "new ActiveXObject('Wscript.Shell').Run('cmd /c c:"
+
+[[order]]
+phrases = [
+  "The Gh0st malware is a widely used remote administration tool",
+  "Gh0st uses a custom TCP protocol to connect",
+  "The Gh0st variants used in the Musical Chairs campaign are distributed using phishing e-mails.",
+  "The infrastructure used in Musical Chairs stands out primarily",
+  "In July, Musical Chairs began deploying a new variant of Gh0st",
+  "Palo Alto Networks WildFire detected the Gh0st malware",
+]
+
+[[figure]]
+page = 1
+box = [103, 504, 343, 660]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 2
+box = [103, 492, 336, 638]
+caption_contains = "Figure 2"
+
+[[figure]]
+page = 3
+box = [103, 393, 359, 689]
+caption_contains = "Figure 3"
+
+[[figure]]
+page = 4
+box = [103, 28, 359, 132]
+caption_contains = "Figure 4"
+
+[[table]]
+page = 2
+header = ["First Seen", "Gh0st TCP Port"]
+
+[[table]]
+page = 5
+header = ["type", "value"]
+
+[[not_heading]]
+text = "Figure 3. Diagram of relationships"
+
+[[not_heading]]
+text = "Compiled: 2015-07-14 02:11:32"

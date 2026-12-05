@@ -1,0 +1,60 @@
+# Written from rendered pages of cisa-aa20-336a.pdf; see corpus/expect/README.md.
+
+[[heading]]
+text = "Advanced Persistent Threat Actors Targeting U.S. Think Tanks"
+level = 1
+
+[[heading]]
+text = "TECHNICAL DETAILS"
+level = 2
+
+[[heading]]
+text = "ATT&CK Profile"
+level = 3
+
+[[heading]]
+text = "MITIGATIONS"
+level = 2
+
+[[heading]]
+text = "IT Staff/Cybersecurity Personnel"
+level = 3
+
+[[heading]]
+text = "Users/Staff"
+
+[[order]]
+phrases = ["TECHNICAL DETAILS", "ATT&CK Profile", "MITIGATIONS", "Leaders", "Users/Staff", "IT Staff/Cybersecurity Personnel", "CONTACT INFORMATION", "REFERENCES", "DISCLAIMER"]
+
+[[order]]
+phrases = ["Initial Access [TA0001]", "Execution [TA0002]", "Persistence [TA0003]", "Privilege Escalation [TA0004]", "Defense Evasion [TA0005]", "Credential Access [TA0006]", "Discovery [TA0007]", "Lateral Movement [TA0008]", "Collection [TA0009]", "Command and Control [TA0011]", "Exfiltration [TA0010]", "Impact [TA0040]"]
+
+[[verbatim]]
+text = "Exfiltration Over Alternative Protocol: Exfiltration Over Unencrypted/Obfuscated Non-C2 Protocol [T1048.003]"
+
+[[verbatim]]
+text = "Event Triggered Execution: Windows Management Instrumentation Event Subscription [T1546.003]"
+
+[[verbatim]]
+text = "Increased telework during the COVID-19 pandemic has expanded workforce reliance on remote connectivity, affording malicious actors more opportunities to exploit those connections and to blend in with increased traffic."
+
+[[verbatim]]
+text = "Implement a training program to familiarize users with identifying social engineering techniques and phishing emails."
+
+[[absent]]
+text = "Page 3 of 8"
+
+[[absent]]
+text = "Page 6 of 8"
+
+[[absent]]
+text = "TLP: WHITE"
+
+[[not_heading]]
+text = "Callout Box"
+
+[[not_heading]]
+text = "Initial Access"
+
+[[not_heading]]
+text = "Command and Control"

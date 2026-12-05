@@ -1,0 +1,66 @@
+# Written from rendered pages of root9b-sofacy.pdf; see corpus/expect/README.md.
+
+# Printed in capitals ("TARGETS FINANCIAL MARKETS") by the font; the text
+# layer holds the mixed-case string below.
+[[heading]]
+text = "targets Financial Markets"
+level = 1
+
+[[heading]]
+text = "The Threat"
+level = 2
+
+[[heading]]
+text = "The Defenders"
+level = 2
+
+[[heading]]
+text = "Winning In Advance"
+level = 2
+
+[[heading]]
+text = "Results"
+level = 2
+
+[[order]]
+phrases = ["The Threat", "The Defenders", "Winning In Advance", "Results", "Footnotes:"]
+
+# Page 3: left column top to bottom, then right column top to bottom.
+[[order]]
+phrases = ["tens of millions of online accounts. Well known for their ability to infiltrate", "reveal the prepositioning of Sofacy zero-day malware.", "Russian President Vladimir Putin recently described the Internet as “an invention of the CIA.”", "others suppose that the crimes committed bearing", "which the Russian Government prefers to remain.", "Started in 2012 and staffed almost entirely by former United States Department of Defense civilians", "root9B operators and software developers designed"]
+
+[[verbatim]]
+text = "0450aaf8ed309ca6baf303837701b5b23aac6f05"
+
+[[verbatim]]
+text = "176.31.112.10"
+
+[[verbatim]]
+text = "exploits, at a cost of hundreds of millions to the victims."
+
+[[figure]]
+page = 2
+box = [322, 559, 576, 727]
+
+[[figure]]
+page = 5
+box = [36, 79, 577, 405]
+
+[[figure]]
+page = 8
+box = [36, 79, 576, 277]
+
+[[absent]]
+text = "The Threat Defiance Report"
+
+[[absent]]
+text = "7 root9b.com"
+
+[[not_heading]]
+text = "“In the last year alone Russian hackers"
+
+[[not_heading]]
+text = "DOMAIN: CBIUAEONLINE.COM"
+
+[[not_heading]]
+text = "Malware SHA1 Hash"

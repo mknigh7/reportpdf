@@ -1,0 +1,89 @@
+# Written from rendered pages of trendmicro-blackgear.pdf; see corpus/expect/README.md.
+
+# Printed in two lines in a large light font under the breadcrumb on page 1.
+[[heading]]
+text = "BLACKGEAR Espionage Campaign Evolves, Adds Japan To Target List"
+level = 1
+
+# Section and subsection headings are all printed in the same italic size
+# ("C&C configuration retrieval" looks like "Binder" or "TSPY_RAMNY"), so no
+# levels are given below the title.
+[[heading]]
+text = "C&C configuration retrieval"
+
+[[heading]]
+text = "Tools Used by BLACKGEAR"
+
+[[heading]]
+text = "Encryption and Decryption"
+
+[[heading]]
+text = "Connections between tools"
+
+[[heading]]
+text = "Indicators of Compromise (IOCs)"
+
+[[order]]
+phrases = ["C&C configuration retrieval", "Tools Used by BLACKGEAR", "Binder", "Downloader", "TSPY_YMALRMINI is another downloader", "Backdoors", "Encryption and Decryption", "Connections between tools", "Conclusion", "Indicators of Compromise (IOCs)"]
+
+[[verbatim]]
+text = "Multiple papers and talks have been released covering this campaign, which used the ELIRKS backdoor when it was first discovered in 2012."
+
+[[verbatim]]
+text = "A defender would be unable to block this change in server from reaching any affected machines unless the legitimate site was blocked as well."
+
+[[verbatim]]
+text = "These encrypted strings are the result of the blog URLs and tags being first encoded with Base64, and then encrypted with DES."
+
+# Page 4: the PDB path wraps after "YmailerCreater –".
+[[verbatim]]
+text = 'C:\toolson-mini\YmailerCreater – Debug\Binder\Binder\YMailer.pdb'
+
+[[verbatim]]
+text = "52d6b30bc578465d8079d9abd0d4c4826b51b25f"
+
+[[verbatim]]
+text = "fbcbbc187e99317c5a36a3667592590a7f5a17d1"
+
+# Page 4: monospace Python listing.
+[[code]]
+text = "z.value -= (y.value + sum.value) ^ (y.value * 16 + k[2]) ^ (( y.value >> 5 ) + k[3])"
+
+[[code]]
+text = "key = [0x8F3B39F1, 0x8D3FBD96, 0x473EAA92, 0x502E41D2]"
+
+[[code]]
+text = "ciphertext = [ciphertext1, ciphertext2] # you can input cipher text here"
+
+[[figure]]
+page = 2
+box = [123, 144, 473, 505]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 3
+box = [102, 28, 494, 305]
+caption_contains = "Figure 3"
+
+[[figure]]
+page = 5
+box = [131, 459, 465, 545]
+caption_contains = "Figure 5"
+
+[[figure]]
+page = 7
+box = [112, 28, 484, 360]
+caption_contains = "Figure 9"
+
+# Running header (date + browser title) and footer (URL + page count).
+[[absent]]
+text = "2016/12/20"
+
+[[absent]]
+text = "trendlabs-security-intelligence/blackgear-espionage-campaign"
+
+[[not_heading]]
+text = "By Joey Chen and MingYen Hsieh"
+
+[[not_heading]]
+text = "Figure 4. BKDR_ELIRKS decryption algorithm"

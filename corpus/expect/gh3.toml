@@ -1,0 +1,168 @@
+# Written from rendered pages of gh3.pdf; see corpus/expect/README.md.
+
+# --- headings ---
+[[heading]]
+text = "Flax Typhoon using legitimate software to quietly access Taiwanese organizations"
+level = 1
+
+[[heading]]
+text = "Who is Flax Typhoon?"
+level = 2
+
+[[heading]]
+text = "Analysis of current campaign"
+level = 2
+
+[[heading]]
+text = "Initial access"
+level = 3
+
+[[heading]]
+text = "Privilege escalation"
+level = 3
+
+[[heading]]
+text = "Command and control"
+level = 3
+
+[[heading]]
+text = "Credential access"
+level = 3
+
+[[heading]]
+text = "Mitigation and protection guidance"
+level = 2
+
+[[heading]]
+text = "Investigating Suspected compromised accounts or affected systems"
+level = 3
+
+[[heading]]
+text = "Detection details and hunting queries"
+level = 2
+
+[[heading]]
+text = "Hunting queries"
+level = 3
+
+[[heading]]
+text = "Microsoft Defender Antivirus"
+
+[[heading]]
+text = "Certutil launched by SQL Server process"
+
+[[heading]]
+text = "Indicators of compromise"
+level = 2
+
+[[heading]]
+text = "References"
+level = 2
+
+# --- code: one per code block (pages 8-10, Menlo) ---
+[[code]]
+text = '| join kind=inner (ipAddressTimes) on $left.RemoteIP == $right.ip'
+
+[[code]]
+text = '"139.180.158.51", datetime("2022-08-30"), datetime("2023-07-27"),'
+
+[[code]]
+text = '| where InitiatingProcessParentFileName == "sqlservr.exe"'
+
+[[code]]
+text = '| where ProcessCommandLine has_any ("conhost.exe", "dllhost.exe") or'
+
+[[code]]
+text = '| where ProcessCommandLine has_all ("certutil", "-urlcache")'
+
+[[code]]
+text = '| where InitiatingProcessAccountName == "MSSQLSERVER"'
+
+[[code]]
+text = '| where FileName in ("conhost.exe", "dllhost.exe")'
+
+[[code]]
+text = '| where InitiatingProcessFileName == "conhost.exe"'
+
+[[code]]
+text = 'or InitiatingProcessVersionInfoProductName == "SoftEther VPN"'
+
+# --- figures ---
+# Figures 2-5 are captions only: their images were not rendered in the print.
+[[figure]]
+page = 2
+box = [59, 462, 536, 619]
+caption_contains = "Figure 1"
+
+# --- verbatim ---
+[[verbatim]]
+text = "a nation-state actor based out of China"
+
+[[verbatim]]
+text = "living-off-the-land techniques and hands-on-keyboard activity"
+
+[[verbatim]]
+text = "https://learn.microsoft.com/azure/sentinel/sentinel-solutions-deploy"
+
+[[verbatim]]
+text = "HackTool:Win32/Mimikatz"
+
+[[verbatim]]
+text = "including MS16-075."
+
+[[verbatim]]
+text = "New, enterprise-joined Windows 11 (22H2 update) installs have this feature enabled by default."
+
+[[verbatim]]
+text = "https://github.com/SoftEtherVPN/SoftEtherVPN_Stable/blob/master/WARNING.TXT"
+
+[[verbatim]]
+text = "Figure 3. Flax Typhoon command altering Sticky Keys behavior"
+
+[[verbatim]]
+text = "192.253.235[.]107"
+
+[[verbatim]]
+text = "cc1f0cdc131dfafd43f60ff0e6a6089cd03e92f1"
+
+# --- order ---
+[[order]]
+phrases = ["Who is Flax Typhoon?", "Analysis of current campaign", "Mitigation and protection guidance", "Detection details and hunting queries", "Indicators of compromise", "References"]
+
+# --- tables ---
+[[table]]
+page = 11
+header = ["IP address", "First seen", "Last seen", "Description"]
+
+[[table]]
+page = 11
+header = ["SHA-1 TLS fingerprint", "Common name (CN)"]
+
+# --- furniture ---
+[[absent]]
+text = "6/25/24, 2:53 PM"
+
+[[absent]]
+text = "Microsoft Security Blog"
+
+[[absent]]
+text = "7/12"
+
+[[absent]]
+text = "12/12"
+
+# --- traps ---
+[[not_heading]]
+text = "August 24, 2023"
+
+[[not_heading]]
+text = "Figure 1. Flax Typhoon attack chain"
+
+[[not_heading]]
+text = "Figure 4. Flax Typhoon command"
+
+[[not_heading]]
+text = "Microsoft 365 Defender is becoming"
+
+[[not_heading]]
+text = "DeviceProcessEvents"

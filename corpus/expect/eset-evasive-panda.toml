@@ -1,0 +1,80 @@
+# Written from rendered pages of eset-evasive-panda.pdf; see corpus/expect/README.md.
+#
+# Note: this is a single-column browser print of the blog post; no page has two
+# text columns, so there is no two-column order check. Almost all figures did
+# not load in the print (only captions remain); the one raster image (page 2,
+# image box 127,180,468,352) shows a code strip only in its top ~28 points, so
+# it is left out as ambiguous.
+
+[[heading]]
+text = "Evasive Panda leverages Monlam Festival to target Tibetans"
+level = 1
+
+[[heading]]
+text = "Evasive Panda profile"
+level = 2
+
+[[heading]]
+text = "Supply-chain compromise"
+level = 2
+
+[[heading]]
+text = "Breaking the hash"
+
+[[heading]]
+text = "MITRE ATT&CK techniques"
+level = 2
+
+[[order]]
+phrases = [
+  "Evasive Panda profile",
+  "Campaign overview",
+  "Watering hole",
+  "Supply-chain compromise",
+  "Nightdoor",
+  "Conclusion",
+  "IoCs",
+  "MITRE ATT&CK techniques",
+  "Appendix",
+]
+
+[[verbatim]]
+text = "The attackers fielded a number of malicious downloaders and full-featured backdoors for the operation, including a publicly undocumented backdoor for Windows that we have named Nightdoor."
+
+[[verbatim]]
+text = "Sometimes the stars do align, and we figured out that the salt was 1qaz0okm!@#."
+
+[[verbatim]]
+text = "1_2_0C64C2BAEF534C8E9058797BCD783DE5_168_0_1_4116_0_00-00-00-00-00-00"
+
+[[table]]
+page = 3
+header = ["Malicious package URL", "Payload type"]
+
+[[table]]
+page = 4
+header = ["SHA-1", "Contacted URL", "Purpose"]
+
+[[table]]
+page = 6
+header = ["Command ID", "Previous command ID", "Description"]
+
+[[table]]
+page = 9
+header = ["IP", "Domain", "Hosting provider", "First seen", "Details"]
+
+[[table]]
+page = 12
+header = ["Tactic", "ID", "Name", "Description"]
+
+[[absent]]
+text = "3/13/24, 5:36 PM"
+
+[[absent]]
+text = "https://www.welivesecurity.com/en/eset-research/evasive-panda-leverages-monlam-festival-target-tibetans/"
+
+[[not_heading]]
+text = "Figure 1. Kagyu Monlam’s website with the dates of the festival"
+
+[[not_heading]]
+text = "Table 1. URLs of the malicious packages"

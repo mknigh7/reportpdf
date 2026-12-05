@@ -1,0 +1,85 @@
+# Written from rendered pages of asert-donot.pdf; see corpus/expect/README.md.
+#
+# This print has no running header, footer or page numbers, so there are no
+# absent checks. Its code appears only as screenshots, so there are no code
+# checks. Section headings are bold at body size, subsections italic; levels
+# are given only for the title.
+
+[[heading]]
+text = "Donot Team Leverages New Modular Malware Framework in South Asia"
+level = 1
+
+[[heading]]
+text = "Campaign Analysis"
+
+[[heading]]
+text = "yty Malware Framework Analysis"
+
+[[heading]]
+text = "Persistence Mechanism"
+
+[[heading]]
+text = "boothelp.exe – Plugin Downloader"
+
+[[heading]]
+text = "Appendix A (IOCs):"
+
+[[order]]
+phrases = ["Key Findings", "Overview", "Campaign Analysis", "Attribution", "yty Malware Framework Analysis", "Circular.xls Analysis", "Command & Control", "Appendix A (IOCs):"]
+
+# Printed with an "ff" ligature that the text layer drops ("8ff61dde").
+[[verbatim]]
+text = "9ce56e1403469fc74c8ff61dde4e83ad72597c66ce07bbae12fa70183687b32d"
+
+# "fl" ligature in "/football/flag", page 10.
+[[verbatim]]
+text = "theme by beaconing to the “/football/flag” folder on the C2 server"
+
+[[verbatim]]
+text = 'C:\Users\803\Desktop\ytyboth\yty 2.0\Release\boothelp.pdb'
+
+[[verbatim]]
+text = "Mimics weekly English-language newspaper in Sri Lanka"
+
+[[verbatim]]
+text = "The Donot Team relies heavily on subdomains. Nearly every domain discovered through the course of this investigation had multiple, unique subdomains"
+
+# Screenshots (image boxes; the bordered frame below each also holds a link
+# line and the caption).
+[[figure]]
+page = 1
+box = [33, 356, 432, 650]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 5
+box = [33, 33, 480, 381]
+caption_contains = "Figure 2"
+
+[[figure]]
+page = 9
+box = [33, 33, 480, 453]
+caption_contains = "Figure 8"
+
+[[figure]]
+page = 10
+box = [33, 92, 480, 167]
+caption_contains = "Figure 9"
+
+[[figure]]
+page = 19
+box = [33, 275, 480, 644]
+caption_contains = "Figure 17"
+
+# Bold field labels, byline and captions.
+[[not_heading]]
+text = "Compilation Date:"
+
+[[not_heading]]
+text = "PDB Path:"
+
+[[not_heading]]
+text = "Authors: Dennis Schwarz and Jill Sopko"
+
+[[not_heading]]
+text = "Figure 1: Pakistan themed decoy document"

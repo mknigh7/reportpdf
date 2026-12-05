@@ -1,0 +1,13 @@
+{
+ "allowed_errors": {
+  "NotAPdf": 606
+ },
+ "crashes": [],
+ "defects": [],
+ "outcomes": {
+  "allowed_error": 606,
+  "ok": 1394
+ },
+ "runs": 2000,
+ "seed": 1
+}

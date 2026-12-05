@@ -1,0 +1,144 @@
+# Written from rendered pages of gh4.pdf; see corpus/expect/README.md.
+
+# --- Headings ---
+[[heading]]
+text = "Chinese State-Sponsored RedJuliett Intensifies Taiwanese Cyber Espionage via Network Perimeter Exploitation"
+level = 1
+
+[[heading]]
+text = "Executive Summary"
+level = 2
+
+[[heading]]
+text = "Key Findings"
+level = 2
+
+[[heading]]
+text = "Background"
+level = 2
+
+[[heading]]
+text = "Threat and Technical Analysis"
+level = 2
+
+[[heading]]
+text = "RedJuliett SoftEther Infrastructure"
+level = 3
+
+[[heading]]
+text = "Likely RedJuliett Victim Organizations Communicating with Threat Actor-Controlled SoftEther Servers"
+level = 3
+
+[[heading]]
+text = "RedJuliett Targets Internet-Facing Web Servers and Appliances"
+level = 3
+
+[[heading]]
+text = "Targets of RedJuliett Reconnaissance or Attempted Exploitation Activity"
+
+[[heading]]
+text = "Suspected Source Range Administration Activity from Fuzhou, Fujian Province"
+level = 3
+
+[[heading]]
+text = "Mitigations"
+level = 2
+
+[[heading]]
+text = "Outlook"
+level = 2
+
+[[heading]]
+text = "Appendix A — Indicators of Compromise"
+level = 2
+
+[[heading]]
+text = "Appendix B — Mitre ATT&CK Techniques"
+level = 2
+
+# --- Code (Appendix A boxed Courier block) ---
+[[code]]
+text = "137.220.36[.]87 (since 2024-05-09)"
+
+# --- Verbatim ---
+[[verbatim]]
+text = "attempted exploitation against over 70 Taiwanese organizations in the academic, government, think tank, and technology sectors, as well as multiple de facto embassies."
+
+[[verbatim]]
+text = "exploiting the Linux elevation of privilege vulnerability DirtyCow (CVE-2016-5195)."
+
+[[verbatim]]
+text = "as determined through the Recorded Future Vulnerability Intelligence module."
+
+[[verbatim]]
+text = "including two media organizations, a charity, and a non-governmental organization (NGO) focused on human rights."
+
+[[verbatim]]
+text = "RedJuliett closely overlaps with public reporting under the aliases Flax Typhoon (Microsoft) and Ethereal Panda (CrowdStrike)."
+
+[[verbatim]]
+text = "9f01fc7cad8cdd8d934e2d2f033d7199a5e96e4a"
+
+[[verbatim]]
+text = "Persistence: Server Software Component: Web Shell"
+
+# --- Order across main sections ---
+[[order]]
+phrases = ["Executive Summary", "Key Findings", "Background", "Threat and Technical Analysis", "RedJuliett SoftEther Infrastructure", "Suspected Source Range Administration Activity", "Mitigations", "Outlook", "Appendix A", "Appendix B"]
+
+# --- Figures ---
+[[figure]]
+page = 4
+box = [38, 122, 578, 370]
+caption_contains = "Figure 1"
+
+[[figure]]
+page = 6
+box = [38, 74, 578, 529]
+caption_contains = "Figure 2"
+
+[[figure]]
+page = 7
+box = [38, 209, 578, 543]
+caption_contains = "Figure 3"
+
+[[figure]]
+page = 9
+box = [38, 90, 578, 424]
+caption_contains = "Figure 4"
+
+# --- Tables ---
+[[table]]
+page = 4
+header = ["SHA-1 TLS certificate fingerprint", "Common name (CN)"]
+
+[[table]]
+page = 5
+header = ["SHA-1 TLS certificate fingerprint", "Common name (CN)"]
+
+[[table]]
+page = 12
+header = ["Tactic: Technique", "ATT&CK Code"]
+
+# --- Furniture ---
+[[absent]]
+text = "CTA-CN-2024-0624"
+
+[[absent]]
+text = "www.recordedfuture.com"
+
+# --- Not headings ---
+[[not_heading]]
+text = "Note: The analysis cut-off date"
+
+[[not_heading]]
+text = "Active RedJuliett servers as of May 21, 2024"
+
+[[not_heading]]
+text = "Domains:"
+
+[[not_heading]]
+text = "Figure 1: Overview of RedJuliett operations"
+
+[[not_heading]]
+text = "Resource Development:"

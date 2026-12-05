@@ -1,0 +1,65 @@
+# Written from rendered pages of ncsc-apt29-vaccine.pdf; see corpus/expect/README.md.
+
+[[heading]]
+text = "Advisory: APT29 targets COVID-19 vaccine development"
+level = 1
+
+[[heading]]
+text = "Introduction"
+level = 2
+
+[[heading]]
+text = "Details of techniques"
+level = 2
+
+[[heading]]
+text = "Initial infection vectors"
+level = 3
+
+[[heading]]
+text = "SoreFang malware"
+level = 3
+
+[[heading]]
+text = "Indicators of compromise and detection rules"
+
+[[heading]]
+text = "WellMess IOCs"
+
+[[order]]
+phrases = ["About this document", "Disclaimer", "Introduction", "Details of techniques", "Persistent access", "WellMess malware", "WellMail malware", "Certificate usage", "SoreFang malware", "Conclusion", "Appendix", "External Reading", "Mitigation"]
+
+[[verbatim]]
+text = "The United States’ Department of Homeland Security’s Cybersecurity and Infrastructure Security Agency (DHS CISA) endorses the technical detail and mitigation advice provided in this advisory."
+
+[[verbatim]]
+text = "The group also uses spear-phishing to obtain authentication credentials to internet-accessible login pages for target organisations."
+
+[[verbatim]]
+text = "subjectKeyIdentifier (SKI) '0102030406', and used the subjects 'C=Tunis, O=IT' and 'O=GMO GlobalSign, Inc' respectively."
+
+[[code]]
+text = "rule wellmess_botlib_function_names {"
+
+[[code]]
+text = '$s45 = "botlib.(*KeySizeError).Error" ascii wide'
+
+[[code]]
+text = '$f = "@[^\\s]+?\\s(?P<tar>.*?)\\s"'
+
+[[code]]
+text = "uint32(0) == 0x464C457F and any of ($a*) and any of ($b*)"
+
+[[table]]
+page = 6
+header = ["IP Addresses"]
+
+[[table]]
+page = 10
+header = ["IP Addresses (Malware)"]
+
+[[not_heading]]
+text = "Protect your devices and networks by keeping them up to date"
+
+[[not_heading]]
+text = "Treat people as your first line of defence"
