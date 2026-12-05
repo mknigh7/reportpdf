@@ -151,8 +151,19 @@ def _img():
     return ImageReader(Image.new("RGB", (8, 8), (200, 30, 30)))
 
 
+def test_pdf_without_text_layer_has_empty_conversion():
+    def draw(c, _):
+        c.drawImage(_img(), 0, 0, 612, 792)
+
+    document = reportpdf.convert(_pdf(draw))
+    assert document.counts["pages_without_text"] == 1
+    assert document.blocks == []
+    assert document.markdown() == ""
+
+
 def test_many_large_boxes_cluster_fast():
     def draw(c, _):
+        c.drawString(72, 1450, "Graphic clustering stress test.")
         c.setFillColorRGB(0.1, 0.2, 0.8)
         for _ in range(12_000):
             c.rect(100, 100, 1200, 1200, fill=1, stroke=0)
@@ -164,6 +175,7 @@ def test_many_large_boxes_cluster_fast():
 
 def test_crowded_cell_does_not_merge_distant_figures():
     def draw(c, _):
+        c.drawString(72, 700, "Two illustrations on this page.")
         c.drawImage(_img(), 72, 400, 100, 100)
         c.drawImage(_img(), 187, 400, 100, 100)
         c.setFillColorRGB(0, 0, 0)
