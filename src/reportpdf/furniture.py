@@ -41,8 +41,6 @@ def mark_furniture(pages: list[tuple[float, list[Line]]]) -> None:
         top_band = height * tuning.FURNITURE_BAND
         bottom_band = height * (1 - tuning.FURNITURE_BAND)
         for line in lines:
-            if line.role == "table":
-                continue
             mid = (line.top + line.bottom) / 2
             if mid <= top_band:
                 band = "header"
