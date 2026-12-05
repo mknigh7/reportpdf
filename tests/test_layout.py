@@ -185,6 +185,16 @@ def test_crowded_cell_does_not_merge_distant_figures():
     assert len(_figures(_pdf(draw))) == 2
 
 
+@pytest.mark.parametrize(("offset_y", "figure_count"), [(90, 2), (0, 1)])
+def test_raster_images_at_corners_separate_but_edge_aligned_tiles_join(offset_y, figure_count):
+    def draw(c, _):
+        c.drawString(72, 700, "Two illustrations on this page.")
+        c.drawImage(_img(), 72, 400, 100, 100)
+        c.drawImage(_img(), 162, 400 - offset_y, 100, 100)
+
+    assert len(_figures(_pdf(draw))) == figure_count
+
+
 def test_left_column_figure_keeps_its_place():
     def draw(c, _):
         for x in (72, 330):

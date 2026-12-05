@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import bisect
 import re
+from collections.abc import Iterator
 from dataclasses import dataclass, field
 
 from . import tuning
@@ -77,12 +78,14 @@ def _text_in(box: Box, centers, ys: list[float]) -> tuple[int, float]:
     return count, (right - left) / (x1 - x0)
 
 
-def graphic_objects(objects: list[PageObject], lines: list[Line]):
+def graphic_objects(
+    objects: list[PageObject], lines: list[Line]
+) -> tuple[list[Box], set[int], set[int], list[Box]]:
     """Split page objects into graphics and rules (7.3).
 
     Returns the graphic boxes (images, shadings, paths that draw a picture),
-    the indexes among them that are single plain filled rectangles, and the
-    rule boxes. A box behind text is neither: one whose text spans at least
+    the indexes of plain filled rectangles and raster images, and the rule
+    boxes. A box behind text is neither: one whose text spans at least
     half its width (code, a callout, inline code), or one flush against
     another such box (shaded table cells). A box holding a short label and
     standing apart is a diagram node, and part of a picture.
@@ -115,11 +118,14 @@ def graphic_objects(objects: list[PageObject], lines: list[Line]):
     behind = _boxes_behind_text(holders)
     out: list[Box] = []
     plain_rects: set[int] = set()
+    images: set[int] = set()
     for obj in others + [h for h, _ in holders if id(h) not in behind]:
         if obj.kind == "path" and obj.rect and obj.fill is not None:
             plain_rects.add(len(out))
+        if obj.kind == "image":
+            images.add(len(out))
         out.append(obj.box)
-    return out, plain_rects, rules
+    return out, plain_rects, images, rules
 
 
 def _boxes_behind_text(holders: list[tuple[PageObject, float]]) -> set[int]:
@@ -276,6 +282,28 @@ def _inside_any(box: Box, regions: list[Box]) -> bool:
     return any(r[0] - 1 <= cx <= r[2] + 1 and r[1] - 1 <= cy <= r[3] + 1 for r in regions)
 
 
+def _split_corner_images(
+    clusters: list[tuple[Box, list[int]]], boxes: list[Box], images: set[int]
+) -> Iterator[tuple[Box, list[int]]]:
+    """Keep two large raster images separate when only their corners meet."""
+    for box, members in clusters:
+        if len(members) == 2 and all(k in images for k in members):
+            a, b = (boxes[k] for k in members)
+            width = min(a[2] - a[0], b[2] - b[0])
+            height = min(a[3] - a[1], b[3] - b[1])
+            overlap_x = min(a[2], b[2]) - max(a[0], b[0])
+            overlap_y = min(a[3], b[3]) - max(a[1], b[1])
+            if (
+                min(width, height) >= tuning.CLUSTER_MIN_SIDE
+                and overlap_x < tuning.RASTER_CORNER_SHARE * width
+                and overlap_y < tuning.RASTER_CORNER_SHARE * height
+            ):
+                yield a, [members[0]]
+                yield b, [members[1]]
+                continue
+        yield box, members
+
+
 def find_figures(
     page: int,
     width: float,
@@ -293,7 +321,7 @@ def find_figures(
     body_lines = [ln for ln in lines if not ln.role]
     if tables:
         objects = [o for o in objects if not _inside_any(o.box, tables)]
-    boxes, plain_rects, rules = graphic_objects(objects, body_lines)
+    boxes, plain_rects, images, rules = graphic_objects(objects, body_lines)
     if not boxes:
         return []
     page_area = width * height
@@ -301,7 +329,7 @@ def find_figures(
     figures: list[Figure] = []
     clusters = cluster_boxes(boxes, tuning.CLUSTER_MERGE_DISTANCE)
     clusters = _attach_rules(clusters, rules, tuning.CLUSTER_MERGE_DISTANCE)
-    for box, members in clusters:
+    for box, members in _split_corner_images(clusters, boxes, images):
         x0, y0, x1, y1 = box
         thin, long = sorted((x1 - x0, y1 - y0))
         if (
