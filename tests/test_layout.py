@@ -66,6 +66,27 @@ def test_list_item_after_page_break_is_not_joined():
     ]
 
 
+def test_ruled_table_keeps_dates_and_counts_near_page_edge():
+    def draw(c, k):
+        for y in (782, 762, 742, 722):
+            c.line(72, y, 360, y)
+        for x in (72, 180, 290, 360):
+            c.line(x, 722, x, 782)
+        rows = [
+            ("Location", "Date", "Count"),
+            ("Rosemead", f"07/0{k + 1}/2015", "38"),
+            ("San Diego", "08/12/2015", "129"),
+        ]
+        for y, row in zip((769, 749, 729), rows, strict=True):
+            for x, value in zip((77, 185, 295), row, strict=True):
+                c.drawString(x, y, value)
+        c.drawCentredString(306, 25, str(k + 1))
+
+    document = reportpdf.convert(_pdf(draw, pages=3))
+    assert "| Rosemead | 07/01/2015 | 38 |" in document.markdown()
+    assert [b.text for b in document.blocks if b.kind == "furniture"] == ["1", "2", "3"]
+
+
 def _code_blocks(data: bytes) -> list[str]:
     return [b.text for b in reportpdf.convert(data).blocks if b.kind == "code"]
 

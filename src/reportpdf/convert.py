@@ -127,7 +127,6 @@ def _convert_open(doc: OpenDocument, max_pages: int, use_tags: str, limits: Limi
 
 def layout(ctx: Context) -> list[Block]:
     """Run the layout stages over every page and return blocks in reading order."""
-    mark_furniture([(pd.loaded.height, pd.lines) for pd in ctx.pages])
     ctx.body_size = body_size(ctx)
     for pd in ctx.pages:
         mark_graphic_bullets(pd.lines, pd.loaded.objects)
@@ -135,15 +134,8 @@ def layout(ctx: Context) -> list[Block]:
             pd.loaded.objects, pd.loaded.width, pd.loaded.height, ctx.body_size * 1.2
         )
         mark_shades(pd.lines, boxes)
-    labels: dict = {}
-    if ctx.use_tags == "auto":
-        for pd in ctx.pages:
-            if pd.loaded.tags:
-                labels.update(page_labels(pd.loaded))
-        pages_lines = [(pd.number, pd.lines) for pd in ctx.pages]
-        if not labels or coverage(labels, pages_lines) < tuning.TAG_COVERAGE:
-            labels = {}
-    # Ruled (and tagged) tables first: their columns are not page columns.
+    # A ruled grid establishes which lines are cells, including dates and
+    # numbers that would otherwise look like furniture near the page edge.
     tables = [
         ruled_tables(
             pd.number,
@@ -155,6 +147,16 @@ def layout(ctx: Context) -> list[Block]:
         )
         for pd in ctx.pages
     ]
+    mark_furniture([(pd.loaded.height, pd.lines) for pd in ctx.pages])
+    labels: dict = {}
+    if ctx.use_tags == "auto":
+        for pd in ctx.pages:
+            if pd.loaded.tags:
+                labels.update(page_labels(pd.loaded))
+        pages_lines = [(pd.number, pd.lines) for pd in ctx.pages]
+        if not labels or coverage(labels, pages_lines) < tuning.TAG_COVERAGE:
+            labels = {}
+    # Tagged tables also claim their lines before finding page columns.
     if labels:
         tables = [
             replace_overlapping(
