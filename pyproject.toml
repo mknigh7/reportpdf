@@ -6,10 +6,28 @@ readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
+authors = [{ name = "mknigh7" }]
+keywords = ["pdf", "markdown", "pdfium", "threat-intelligence", "document-conversion"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Text Processing :: Markup :: Markdown",
+    "Topic :: Security",
+]
 dependencies = [
     "pypdfium2>=4.30",
     "pillow>=10",
 ]
+
+[project.urls]
+Repository = "https://github.com/mknigh7/reportpdf"
+Issues = "https://github.com/mknigh7/reportpdf/issues"
+Changelog = "https://github.com/mknigh7/reportpdf/blob/main/CHANGELOG.md"
 
 [project.scripts]
 reportpdf = "reportpdf.__main__:main"
