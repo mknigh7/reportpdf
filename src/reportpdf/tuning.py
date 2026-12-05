@@ -150,7 +150,8 @@ RULE_ATTACH_WORK = 0
 HOLDS_TEXT_SCAN = 400
 
 # --- 7.4 Columns -----------------------------------------------------------
-GUTTER_MIN_WIDTH = 8.0
+GUTTER_MIN_WIDTH = 12.0
+NARROW_GUTTER_MIN_WIDTH = 8.0
 GUTTER_MIN_LINES = 5
 # A figure or table at least this share of the text's width ends a band.
 WIDE_BLOCK_SHARE = 0.5
