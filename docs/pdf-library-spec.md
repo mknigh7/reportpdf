@@ -345,7 +345,7 @@ Built before text is classified, from page objects only:
 ### 7.4 Columns and reading order
 
 - Find vertical gutters by projecting line boxes onto the x axis within
-  horizontal bands of the page; a gutter is an empty strip at least 12
+  horizontal bands of the page; a gutter is an empty strip at least 8
   points wide spanning at least 5 lines on both sides. Full-width elements
   (a title, a wide table, a wide figure) end one band and start the next.
 - Order: bands top to bottom; inside a band, columns left to right; inside

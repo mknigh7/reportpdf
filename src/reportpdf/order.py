@@ -2,7 +2,7 @@
 
 Lines are grouped into rows (shared baseline). Rows are then grouped into
 bands: a band is a run of rows that a vertical gutter crosses without
-touching any line. A gutter is an empty strip at least 12 points wide with
+touching any line. A gutter is an empty strip at least 8 points wide with
 at least 5 lines on each side; a full-width element ends one band and
 starts the next. Reading order: bands top to bottom; inside a band, columns
 left to right; inside a column, lines top to bottom.

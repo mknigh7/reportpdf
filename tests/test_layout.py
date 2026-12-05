@@ -188,6 +188,23 @@ def test_left_column_figure_keeps_its_place():
     assert left_figure < right_text[0]
 
 
+def test_narrow_gutters_keep_three_prose_columns_in_order():
+    def draw(c, _):
+        for column, x in zip(("Alpha", "Bravo", "Charlie"), (45, 222, 399), strict=True):
+            for k in range(8):
+                text = f"{column} line {k} continues in this column."
+                line = c.beginText(x, 700 - 13 * k)
+                line.setHorizScale(100 * 168 / c.stringWidth(text, "Helvetica", 10))
+                line.textLine(text)
+                c.drawText(line)
+
+    document = reportpdf.convert(_pdf(draw))
+    assert document.counts["tables"] == 0
+    markdown = document.markdown()
+    assert markdown.index("Alpha line 7") < markdown.index("Bravo line 0")
+    assert markdown.index("Bravo line 7") < markdown.index("Charlie line 0")
+
+
 def test_label_outside_page_keeps_reference_valid():
     def draw(c, _):
         c.drawImage(_img(), 0, 300, 200, 200)
