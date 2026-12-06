@@ -1,5 +1,37 @@
 # Changelog
 
+## 0.3.0 (2026-12-05)
+
+Changed
+- Requires `pypdfium2` 5.0 or later; the text extraction uses bindings
+  added there.
+- Columns: two or more gutters can establish columns with gaps as narrow
+  as 8 points (three-column layouts). Two-column layouts keep the
+  12-point gutter rule.
+- Figures: two raster images that overlap only at a corner are separate
+  figures.
+
+Fixed
+- Tables: dates and counts in ruled table cells near the top or bottom
+  page margin are no longer taken for page furniture. Only cells inside a
+  drawn grid are protected this way.
+- A PDF with no characters on any page converts to an empty result
+  without running layout.
+
+Documentation
+- README restructured and corrected: the `reportpdf` command and its exit
+  status, figure caption escaping and the fallback to alt text, and the
+  conservation exceptions (hidden text is left out, not counted).
+- `docs/pdf-library-spec.md` rewritten from the original build brief into
+  a design specification checked against the implementation.
+- Added `SECURITY.md`.
+
+Project
+- CI runs ruff and the tests on Python 3.12, 3.13 and 3.14.
+- Package metadata: authors, keywords, classifiers and project URLs.
+- `exclude-newer = "7 days"` is set in `pyproject.toml`, so the lockfile
+  resolves the same way everywhere.
+
 ## 0.2.0 (2026-11-11)
 
 Added
