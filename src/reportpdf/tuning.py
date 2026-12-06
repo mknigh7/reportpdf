@@ -99,6 +99,9 @@ MAX_SHADED_BOXES = 2000
 CLUSTER_MERGE_DISTANCE = 6.0
 # Clusters smaller than this on both sides are dropped (icons, bullets).
 CLUSTER_MIN_SIDE = 40.0
+# Two large raster images sharing less than this fraction along both axes
+# meet only at a corner; edge-aligned tiles still form a single figure.
+RASTER_CORNER_SHARE = 0.15
 # Clusters covering more than this share of the page are backgrounds.
 CLUSTER_MAX_PAGE_SHARE = 0.9
 # A cluster covering a text line's box by more than this share makes the
@@ -148,6 +151,7 @@ HOLDS_TEXT_SCAN = 400
 
 # --- 7.4 Columns -----------------------------------------------------------
 GUTTER_MIN_WIDTH = 12.0
+NARROW_GUTTER_MIN_WIDTH = 8.0
 GUTTER_MIN_LINES = 5
 # A figure or table at least this share of the text's width ends a band.
 WIDE_BLOCK_SHARE = 0.5

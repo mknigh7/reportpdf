@@ -2,10 +2,10 @@
 
 Lines are grouped into rows (shared baseline). Rows are then grouped into
 bands: a band is a run of rows that a vertical gutter crosses without
-touching any line. A gutter is an empty strip at least 12 points wide with
-at least 5 lines on each side; a full-width element ends one band and
-starts the next. Reading order: bands top to bottom; inside a band, columns
-left to right; inside a column, lines top to bottom.
+touching any line. A gutter is an empty strip with at least 5 lines on each
+side. A full-width element ends one band and starts the next. Reading order:
+bands top to bottom; inside a band, columns left to right; inside a column,
+lines top to bottom.
 
 False splits are worse than missed ones, so a band only counts as columns
 when each column is a reasonable share of the band's width and holds lines
@@ -38,10 +38,10 @@ def rows(lines: list[Line]) -> list[list[Line]]:
 
 
 def _gaps(intervals: list[tuple[float, float]]) -> list[tuple[float, float]]:
-    """Empty strips at least GUTTER_MIN_WIDTH wide between merged intervals."""
+    """Empty strips wide enough to consider between merged intervals."""
     out = []
     for (_, a1), (b0, _) in zip(intervals, intervals[1:], strict=False):
-        if b0 - a1 >= tuning.GUTTER_MIN_WIDTH:
+        if b0 - a1 >= tuning.NARROW_GUTTER_MIN_WIDTH:
             out.append((a1, b0))
     return out
 
@@ -94,30 +94,44 @@ def _columns_ok(band_rows: list[list[Line]], gutters: list[tuple[float, float]])
 def bands(page_rows: list[list[Line]]) -> list[Band]:
     """Split rows into bands, each with the gutters that cross it.
 
-    From each row, a window grows while some gutter survives; at its end the
-    window is a band if its columns pass the checks, and otherwise the
-    starting row is single-column. Windows are capped at MAX_BAND_ROWS rows,
-    so the work is linear in the rows times that cap.
+    From each row, a window grows while a standard gutter or two narrower
+    gutters survive. Keep the best window of each kind so an invalid narrow
+    split cannot erase a valid standard split. Windows are capped at
+    MAX_BAND_ROWS rows, so the work is linear in the rows times that cap.
     """
     out: list[Band] = []
     i = 0
     n = len(page_rows)
     while i < n:
         intervals: list[tuple[float, float]] = []
-        gaps: list[tuple[float, float]] = []
+        wide_gaps: list[tuple[float, float]] = []
+        narrow_gaps: list[tuple[float, float]] = []
+        wide_end = narrow_end = i
         j = i
         while j < n and j - i < tuning.MAX_BAND_ROWS:
-            trial = intervals
             for ln in page_rows[j]:
-                trial = _add(trial, ln.left, ln.right)
-            trial_gaps = _gaps(trial)
-            if not trial_gaps:
+                intervals = _add(intervals, ln.left, ln.right)
+            gaps = _gaps(intervals)
+            wide = [g for g in gaps if g[1] - g[0] >= tuning.GUTTER_MIN_WIDTH]
+            if not wide and len(gaps) < 2:
                 break
-            intervals, gaps = trial, trial_gaps
             j += 1
-        if j - i >= tuning.GUTTER_MIN_LINES and _columns_ok(page_rows[i:j], gaps):
-            out.append(Band(page_rows[i:j], gaps))
-            i = j
+            if wide:
+                wide_gaps, wide_end = wide, j
+            if len(gaps) >= 2:
+                narrow_gaps, narrow_end = gaps, j
+        narrow_rows = page_rows[i:narrow_end]
+        wide_rows = page_rows[i:wide_end]
+        if (
+            len(narrow_rows) >= tuning.GUTTER_MIN_LINES
+            and narrow_end >= wide_end
+            and _columns_ok(narrow_rows, narrow_gaps)
+        ):
+            out.append(Band(narrow_rows, narrow_gaps))
+            i = narrow_end
+        elif len(wide_rows) >= tuning.GUTTER_MIN_LINES and _columns_ok(wide_rows, wide_gaps):
+            out.append(Band(wide_rows, wide_gaps))
+            i = wide_end
         else:
             out.append(Band([page_rows[i]], []))
             i += 1

@@ -66,6 +66,27 @@ def test_list_item_after_page_break_is_not_joined():
     ]
 
 
+def test_ruled_table_keeps_dates_and_counts_near_page_edge():
+    def draw(c, k):
+        for y in (782, 762, 742, 722):
+            c.line(72, y, 360, y)
+        for x in (72, 180, 290, 360):
+            c.line(x, 722, x, 782)
+        rows = [
+            ("Location", "Date", "Count"),
+            ("Rosemead", f"07/0{k + 1}/2015", "38"),
+            ("San Diego", "08/12/2015", "129"),
+        ]
+        for y, row in zip((769, 749, 729), rows, strict=True):
+            for x, value in zip((77, 185, 295), row, strict=True):
+                c.drawString(x, y, value)
+        c.drawCentredString(306, 25, str(k + 1))
+
+    document = reportpdf.convert(_pdf(draw, pages=3))
+    assert "| Rosemead | 07/01/2015 | 38 |" in document.markdown()
+    assert [b.text for b in document.blocks if b.kind == "furniture"] == ["1", "2", "3"]
+
+
 def _code_blocks(data: bytes) -> list[str]:
     return [b.text for b in reportpdf.convert(data).blocks if b.kind == "code"]
 
@@ -130,8 +151,19 @@ def _img():
     return ImageReader(Image.new("RGB", (8, 8), (200, 30, 30)))
 
 
+def test_pdf_without_text_layer_has_empty_conversion():
+    def draw(c, _):
+        c.drawImage(_img(), 0, 0, 612, 792)
+
+    document = reportpdf.convert(_pdf(draw))
+    assert document.counts["pages_without_text"] == 1
+    assert document.blocks == []
+    assert document.markdown() == ""
+
+
 def test_many_large_boxes_cluster_fast():
     def draw(c, _):
+        c.drawString(72, 1450, "Graphic clustering stress test.")
         c.setFillColorRGB(0.1, 0.2, 0.8)
         for _ in range(12_000):
             c.rect(100, 100, 1200, 1200, fill=1, stroke=0)
@@ -143,6 +175,7 @@ def test_many_large_boxes_cluster_fast():
 
 def test_crowded_cell_does_not_merge_distant_figures():
     def draw(c, _):
+        c.drawString(72, 700, "Two illustrations on this page.")
         c.drawImage(_img(), 72, 400, 100, 100)
         c.drawImage(_img(), 187, 400, 100, 100)
         c.setFillColorRGB(0, 0, 0)
@@ -150,6 +183,16 @@ def test_crowded_cell_does_not_merge_distant_figures():
             c.rect(165, 450, 2, 2, fill=1, stroke=0)
 
     assert len(_figures(_pdf(draw))) == 2
+
+
+@pytest.mark.parametrize(("offset_y", "figure_count"), [(90, 2), (0, 1)])
+def test_raster_images_at_corners_separate_but_edge_aligned_tiles_join(offset_y, figure_count):
+    def draw(c, _):
+        c.drawString(72, 700, "Two illustrations on this page.")
+        c.drawImage(_img(), 72, 400, 100, 100)
+        c.drawImage(_img(), 162, 400 - offset_y, 100, 100)
+
+    assert len(_figures(_pdf(draw))) == figure_count
 
 
 def test_left_column_figure_keeps_its_place():
@@ -165,6 +208,23 @@ def test_left_column_figure_keeps_its_place():
     left_figure = kinds.index(("figure", 72))
     right_text = [i for i, (k, x) in enumerate(kinds) if k == "paragraph" and x >= 300]
     assert left_figure < right_text[0]
+
+
+def test_narrow_gutters_keep_three_prose_columns_in_order():
+    def draw(c, _):
+        for column, x in zip(("Alpha", "Bravo", "Charlie"), (45, 222, 399), strict=True):
+            for k in range(8):
+                text = f"{column} line {k} continues in this column."
+                line = c.beginText(x, 700 - 13 * k)
+                line.setHorizScale(100 * 168 / c.stringWidth(text, "Helvetica", 10))
+                line.textLine(text)
+                c.drawText(line)
+
+    document = reportpdf.convert(_pdf(draw))
+    assert document.counts["tables"] == 0
+    markdown = document.markdown()
+    assert markdown.index("Alpha line 7") < markdown.index("Bravo line 0")
+    assert markdown.index("Bravo line 7") < markdown.index("Charlie line 0")
 
 
 def test_label_outside_page_keeps_reference_valid():

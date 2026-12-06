@@ -20,7 +20,7 @@ classifiers = [
     "Topic :: Security",
 ]
 dependencies = [
-    "pypdfium2>=4.30",
+    "pypdfium2>=5.0",
     "pillow>=10",
 ]
 

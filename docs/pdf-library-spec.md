@@ -346,7 +346,8 @@ Built before text is classified, from page objects only:
 
 - Find vertical gutters by projecting line boxes onto the x axis within
   horizontal bands of the page; a gutter is an empty strip at least 12
-  points wide spanning at least 5 lines on both sides. Full-width elements
+  points wide spanning at least 5 lines on both sides. Two or more gutters
+  can establish columns with gaps as narrow as 8 points. Full-width elements
   (a title, a wide table, a wide figure) end one band and start the next.
 - Order: bands top to bottom; inside a band, columns left to right; inside
   a column, lines top to bottom.

@@ -583,7 +583,16 @@ def ruled_tables(
         inside = [
             ln
             for ln in lines
-            if not ln.role
+            if (
+                not ln.role
+                # A date or number wholly within a drawn grid can be a cell
+                # even when the furniture pass marked it at the page edge.
+                or (
+                    not from_text
+                    and ln.role in ("header", "footer", "page_number")
+                    and _contains(box, ln.box)
+                )
+            )
             and box[0] - 1 <= (ln.left + ln.right) / 2 <= box[2] + 1
             and box[1] - 1 <= (ln.top + ln.bottom) / 2 <= box[3] + 1
         ]

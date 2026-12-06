@@ -127,6 +127,8 @@ def _convert_open(doc: OpenDocument, max_pages: int, use_tags: str, limits: Limi
 
 def layout(ctx: Context) -> list[Block]:
     """Run the layout stages over every page and return blocks in reading order."""
+    if not any(pd.loaded.chars for pd in ctx.pages):
+        return []
     mark_furniture([(pd.loaded.height, pd.lines) for pd in ctx.pages])
     ctx.body_size = body_size(ctx)
     for pd in ctx.pages:
