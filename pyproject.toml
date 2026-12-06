@@ -1,6 +1,6 @@
 [project]
 name = "reportpdf"
-version = "0.2.0"
+version = "0.3.0"
 description = "Convert born-digital report PDFs into structured Markdown with figure regions"
 readme = "README.md"
 license = "Apache-2.0"
