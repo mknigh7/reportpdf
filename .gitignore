@@ -17,5 +17,5 @@ scores/LATEST.json
 scores/tmp/
 dist/
 
-# render_region crops of other people's figures (spec 11.5 check)
+# render_region crops of other people's figures (spec section 10)
 scores/figures/
