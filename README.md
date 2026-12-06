@@ -190,24 +190,27 @@ for display and structure mode for search and indexing.
 For every page, the characters PDFium reports (leaving out generated ones
 and whitespace, after rule 11) are exactly the characters of the blocks on
 that page, furniture and figure labels included. Layout may put text in the
-wrong block; it never loses or invents text. The exceptions are counted:
-characters with no Unicode mapping (`counts["characters_unmapped"]`), and
+wrong block; it never loses or invents text. The exceptions: characters
+with no Unicode mapping (counted in `counts["characters_unmapped"]`);
 hidden text (outside the crop box, or invisible when the page has visible
-text). A figure's `alt` text comes from the structure tree, not the page,
-and is outside this rule.
+text), which is left out and not counted; and the text of pages skipped
+for `max_characters_per_page` (counted in `counts["pages_skipped"]`). A
+figure's `alt` text comes from the structure tree, not the page, and is
+outside this rule.
 
 ## Errors
 
 The library raises only subclasses of `reportpdf.Error`:
 
-- `NotAPdf`: the bytes are not a PDF PDFium can open.
+- `NotAPdf`: the file cannot be read, or is not a PDF PDFium can open.
 - `Encrypted`: a password is needed, or the one given is wrong.
 - `LimitExceeded`: a limit was reached; its `limit` attribute names it.
 - `Damaged`: nothing usable could be read. A single unreadable page is
   skipped and counted in `counts["pages_skipped"]` instead.
 
 Invalid arguments (a page or box outside the document, a malformed figure
-reference, an unknown `use_tags` value) raise `ValueError`. Exception
+reference, an unknown `use_tags` or `escape` value) raise `ValueError`,
+and a source that is neither bytes nor a path raises `TypeError`. Exception
 messages never contain document text, file names or passwords, so they are
 safe to log.
 
