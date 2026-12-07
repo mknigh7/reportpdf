@@ -18,13 +18,13 @@ empty result, reported by `counts["pages_without_text"]`.
 Requires Python 3.12 or later.
 
 ```bash
-pip install git+https://github.com/mknigh7/reportpdf
+pip install reportpdf
 ```
 
-Or from a checkout:
+To install the latest development version instead:
 
 ```bash
-pip install .
+pip install git+https://github.com/mknigh7/reportpdf
 ```
 
 ## Command line
